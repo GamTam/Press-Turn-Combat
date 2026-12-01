@@ -31,6 +31,8 @@ public class BattleManager : Singleton<BattleManager>
     
     public IEnumerator Start()
     {
+        AkUnitySoundEngine.WakeupFromSuspend();
+        AkUnitySoundEngine.RenderAudio();
         yield return null;
         UpdateState();
         ActionStart();

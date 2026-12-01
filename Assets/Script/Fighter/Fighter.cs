@@ -40,6 +40,7 @@ public class Fighter : MonoBehaviour
     public string MP => _MP + "/" + _stats.MaxMP;
     public Skill[] Skills => _stats.Skills.ToArray();
     public StatusEffectType CurrentStatusEffect => _currentStatusEffect;
+    public FighterTeam CurrentTeam => _currentTeam;
 
     public void SetFighterTeam(FighterTeam team)
     {
@@ -164,35 +165,61 @@ public class Fighter : MonoBehaviour
         else _MP -= skill.CostAmount;
 
         if (target == null) return targetAffinity;
-        
-        targetAffinity = target.AttemptDamage(skill.BaseDamage, skill.ElementType, skill.Healing);
-            
-        string str = _stats.Name + " cast " + skill.Name + " on " + target.Name + "!\n";
 
-        if (skill.Healing)
-        {
-            str = _stats.Name + " healed " + target.Name + "!\n";
-        }
-        else
-        {
-            if (targetAffinity == AffinityTypes.WEAK)
-                str += target.Name + " was weak to " + _stats.Name + "'s attack!\n";
-            else if (targetAffinity == AffinityTypes.RESIST)
-                str += target.Name + " resisted " + _stats.Name + "'s attack!\n";
-            else if (targetAffinity == AffinityTypes.NULL)
-                str += target.Name + " blocked " + _stats.Name + "'s attack!\n";
-            else if (targetAffinity == AffinityTypes.ABSORB)
-                str += target.Name + " absorbed " + _stats.Name + "'s attack!\n";
-        }
-        
         _animator.Play("Skill");
         if (targetAffinity == AffinityTypes.WEAK)
             _bigAttackVoiceline.Post(gameObject); 
         else 
             _skillVoiceline.Post(gameObject);
+        
+        string str;
+        
+        if (skill.Multihit)
+        {
+            str = _stats.Name + " cast " + skill.Name + "!\n";
+            AffinityTypes currentWeakestAffinity = AffinityTypes.NONE;
+            
+            foreach (Fighter fighter in target.CurrentTeam.PartyMembers)
+            {
+                AffinityTypes fighterAffinity =
+                    fighter.AttemptDamage(skill.BaseDamage, skill.ElementType, skill.Healing);
 
-        if (target.CurrentStatusEffect == StatusEffectType.DEAD) str += "<color=red>" + target.Name + " has collapsed!";
-        // else str += target.Name + "'s HP is now " + target.HP + "!";
+                if (fighterAffinity == AffinityTypes.WEAK)
+                    currentWeakestAffinity = AffinityTypes.WEAK;
+                else if (currentWeakestAffinity != AffinityTypes.WEAK && (fighterAffinity == AffinityTypes.ABSORB ||
+                                                                          fighterAffinity == AffinityTypes.NULL ||
+                                                                          fighterAffinity == AffinityTypes.REPEL))
+                    currentWeakestAffinity = fighterAffinity;
+                else
+                    currentWeakestAffinity = fighterAffinity;
+            }
+            
+        }
+        else
+        {
+            targetAffinity = target.AttemptDamage(skill.BaseDamage, skill.ElementType, skill.Healing);
+
+            str = _stats.Name + " cast " + skill.Name + " on " + target.Name + "!\n";
+
+            if (skill.Healing)
+            {
+                str = _stats.Name + " healed " + target.Name + "!\n";
+            }
+            else
+            {
+                if (targetAffinity == AffinityTypes.WEAK)
+                    str += target.Name + " was weak to " + _stats.Name + "'s attack!\n";
+                else if (targetAffinity == AffinityTypes.RESIST)
+                    str += target.Name + " resisted " + _stats.Name + "'s attack!\n";
+                else if (targetAffinity == AffinityTypes.NULL)
+                    str += target.Name + " blocked " + _stats.Name + "'s attack!\n";
+                else if (targetAffinity == AffinityTypes.ABSORB)
+                    str += target.Name + " absorbed " + _stats.Name + "'s attack!\n";
+            }
+            
+            if (target.CurrentStatusEffect == StatusEffectType.DEAD) str += "<color=red>" + target.Name + " has collapsed!";
+        }
+        
         UIManager.Instance.UpdateText(str);
 
         return targetAffinity;
