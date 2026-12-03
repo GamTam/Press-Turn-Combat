@@ -36,6 +36,7 @@ public class BattleManager : Singleton<BattleManager>
         yield return null;
         UpdateState();
         ActionStart();
+        UIManager.Instance.InitHPBars();
     }
     
     public void ActionStart()
@@ -89,10 +90,6 @@ public class BattleManager : Singleton<BattleManager>
                 if (fighter.CurrentStatusEffect != StatusEffectType.DEAD)
                     PressTurns.Add(PressTurn.Full);
             }
-            
-            // TEMP
-            if (CurrentBattleState == BattleState.PlayerTurn) UIManager.Instance.UpdateText("<color=red>The enemy ran out of Press Turns,\n it's now your Turn!");
-            else if (CurrentBattleState == BattleState.EnemyTurn) UIManager.Instance.UpdateText("<color=red>You ran out of Press Turns,\n it's now the Enemy's Turn!");
         }
         
         UIManager.Instance.ShowBattleState();

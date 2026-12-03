@@ -18,7 +18,7 @@ public class SliderWithText : MonoBehaviour
         _slider.maxValue = max;
         _slider.value = startingPoint;
         _backText.text = Mathf.Round(startingPoint).ToString(CultureInfo.InvariantCulture);
-        _backText.text = Mathf.Round(startingPoint).ToString(CultureInfo.InvariantCulture);
+        _frontText.text = Mathf.Round(startingPoint).ToString(CultureInfo.InvariantCulture);
     }
 
     public void SetSliderPosition(int pos)
@@ -41,7 +41,7 @@ public class SliderWithText : MonoBehaviour
 
             _slider.value = value;
             _backText.text = Mathf.Round(value).ToString(CultureInfo.InvariantCulture);
-            _backText.text = Mathf.Round(value).ToString(CultureInfo.InvariantCulture);
+            _frontText.text = Mathf.Round(value).ToString(CultureInfo.InvariantCulture);
             yield return null;
         }
     }

@@ -14,14 +14,14 @@ public class UIManager : Singleton<UIManager>
     [SerializeField] private TMP_Text _fighterNameText;
     [SerializeField] private GameObject _actionButtons;
     [SerializeField] private GameObject _backButton;
+    [SerializeField] private UIHPContainer _uihpContainerPrefab;
     [SerializeField] private BattleTarget _targetReticle;
     [Space] [SerializeField] private GameObject _skillGrid;
     [SerializeField] private Button _skillButtonPrefab;
     [Space] [SerializeField] private AK.Wwise.Event _confirmSound;
     [SerializeField] private AK.Wwise.Event _backSound;
 
-    private List<TMP_Text> _playerPartyHealth = new List<TMP_Text>();
-    private List<TMP_Text> _enemyPartyHealth = new List<TMP_Text>();
+    private List<UIHPContainer> _playerPartyHealth = new List<UIHPContainer>();
 
     private List<Button> _skillButtonList = new List<Button>();
     private List<Skill> _skillList = new List<Skill>();
@@ -37,6 +37,18 @@ public class UIManager : Singleton<UIManager>
     {
         _canvas = GetComponent<Canvas>();
         InputManager.Controls.UI.Cancel.performed += BackButtonPressed;  
+    }
+
+    public void InitHPBars()
+    {
+        foreach (Fighter fighter in BattleManager.Instance.Teams[0].PartyMembers)
+        {
+            UIHPContainer container = Instantiate(_uihpContainerPrefab, _uihpContainerPrefab.transform.parent);
+            container.Init(fighter.Name, fighter.HP, fighter.MaxHP, fighter.MP, fighter.MaxMP);
+            container.gameObject.SetActive(true);
+        
+            fighter._uihpContainer = container;
+        }
     }
     
     public void UpdateText(string str)

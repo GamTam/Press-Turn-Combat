@@ -20,6 +20,7 @@ public class Fighter : MonoBehaviour
     [Space]
     [Header("UI")]
     [SerializeField] private GameObject _reticleTarget;
+    [SerializeField] public UIHPContainer _uihpContainer;
     
     [Space]
     [Header("Voicelines")]
@@ -46,6 +47,7 @@ public class Fighter : MonoBehaviour
     public int HP => _HP;
     public int MaxHP => _stats.MaxHP;
     public int MP => _MP;
+    public int MaxMP => _stats.MaxMP;
     public Skill[] Skills => _stats.Skills.ToArray();
     public StatusEffectType CurrentStatusEffect => _currentStatusEffect;
     public FighterTeam CurrentTeam => _currentTeam;
@@ -129,6 +131,7 @@ public class Fighter : MonoBehaviour
 
         if (healing) affinityToAttack = AffinityTypes.NONE;
         
+        if (_uihpContainer != null) _uihpContainer.UpdateState(_stats.Name, _HP, _stats.MaxHP, _MP, _stats.MaxMP);
         return affinityToAttack;
     }
 
@@ -199,6 +202,8 @@ public class Fighter : MonoBehaviour
             _bigAttackVoiceline.Post(gameObject); 
         else 
             _skillVoiceline.Post(gameObject);
+        
+        if (_uihpContainer != null) _uihpContainer.UpdateState(_stats.Name, _HP, _stats.MaxHP, _MP, _stats.MaxMP);
         
         string str;
         
