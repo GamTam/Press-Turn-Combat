@@ -22,13 +22,9 @@ public class BattleTarget : MonoBehaviour
         if (playSound) _selectSound.Post(gameObject);
 
         if (gameObject.activeSelf)
-        {
             StartCoroutine(SetPositionAnim(screenPos));
-        }
         else
-        {
             _rectTransform.anchoredPosition = screenPos;
-        }
 
         _slider.InitSliderValue(targetMaxHP, targetHP);
     }

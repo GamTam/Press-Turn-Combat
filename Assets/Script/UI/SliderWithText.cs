@@ -10,9 +10,11 @@ public class SliderWithText : MonoBehaviour
     [SerializeField] private TMP_Text _frontText;
     [SerializeField] private TMP_Text _backText;
     [SerializeField] private Slider _slider;
-
+    
     [Space] [SerializeField] private float _transitionTime = 0.25f;
 
+    private bool _inTransition = false;
+    
     public void InitSliderValue(int max, int startingPoint)
     {
         _slider.maxValue = max;
@@ -23,11 +25,14 @@ public class SliderWithText : MonoBehaviour
 
     public void SetSliderPosition(int pos)
     {
-        StartCoroutine(SetSliderPositionAnimated(pos));
+        if (!_inTransition)
+            StartCoroutine(SetSliderPositionAnimated(pos));
     }
 
     private IEnumerator SetSliderPositionAnimated(int pos)
     {
+        _inTransition = true;
+        
         float time = 0f;
         float duration = _transitionTime;
 
@@ -44,5 +49,7 @@ public class SliderWithText : MonoBehaviour
             _frontText.text = Mathf.Round(value).ToString(CultureInfo.InvariantCulture);
             yield return null;
         }
+        
+        _inTransition = false;
     }
 }
