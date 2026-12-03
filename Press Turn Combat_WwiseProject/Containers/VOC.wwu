@@ -1948,6 +1948,465 @@
 								</RandomSequenceContainer>
 							</ChildrenList>
 						</Folder>
+						<Folder Name="BP03" ID="{747F16CC-5EA2-4D80-8703-3E2F218E2C19}" ShortID="234593581">
+							<ChildrenList>
+								<RandomSequenceContainer Name="Attack" ID="{218AE288-CE2D-441A-BC06-2BF285DCA172}" ShortID="787654992">
+									<PropertyList>
+										<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="btl_bp03_atk_00" ID="{73DE0B84-4874-46BC-965C-E72991C15CFC}" ShortID="353927877">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_atk_00" ID="{DB75E6F8-5C38-4FF6-8412-6AA1A2922F3F}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_atk_00.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="673010893"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_atk_00" ID="{DB75E6F8-5C38-4FF6-8412-6AA1A2922F3F}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="btl_bp03_atk_01" ID="{D863B5D2-CAD6-4E86-9B07-587FCB40A35E}" ShortID="552827586">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_atk_01" ID="{A2E2A36E-C45A-4895-8602-66A7F0540FAF}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_atk_01.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="879556798"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_atk_01" ID="{A2E2A36E-C45A-4895-8602-66A7F0540FAF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="btl_bp03_atk_02" ID="{A328529D-E870-4431-9749-DDBE0C91304B}" ShortID="681109105">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_atk_02" ID="{2FC30C51-7DA0-44D1-953D-E9E14BB34FB6}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_atk_02.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="65945467"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_atk_02" ID="{2FC30C51-7DA0-44D1-953D-E9E14BB34FB6}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="BigHit" ID="{BB3AEB3D-03BA-49EA-8B01-214977E68ECD}" ShortID="238364065">
+									<PropertyList>
+										<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="btl_bp03_bigHit_00" ID="{D6EEF088-AD5E-4691-A3B3-F393FC48487C}" ShortID="809518475">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_bigHit_00" ID="{1C9CA6CA-6FA5-454F-B521-12916C4E3698}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_bigHit_00.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="924689701"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_bigHit_00" ID="{1C9CA6CA-6FA5-454F-B521-12916C4E3698}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="Die" ID="{1CE7A46B-2364-414E-90F4-B4E2D3A7A95D}" ShortID="817280805">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="btL_bp03_die_00" ID="{EC8B2EC3-8821-495A-B3B9-31780490F6C1}" ShortID="1044564029">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btL_bp03_die_00" ID="{A4C17976-A6BD-4348-B3D3-51C9EBE55464}">
+													<Language>English(US)</Language>
+													<AudioFile>btL_bp03_die_00.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="954535367"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btL_bp03_die_00" ID="{A4C17976-A6BD-4348-B3D3-51C9EBE55464}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="Hit" ID="{FF867115-F135-4D68-B43A-55E1F190636E}" ShortID="824853949">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="btl_bp03_hit_00" ID="{8454B07E-CC66-4942-8C3E-6A4C71DD00B9}" ShortID="63886360">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_hit_00" ID="{BC05785C-B812-4292-8235-50B76D937D07}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_hit_00.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="5193094"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_hit_00" ID="{BC05785C-B812-4292-8235-50B76D937D07}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="btl_bp03_hit_01" ID="{9DC8D0BA-7BF8-4955-A0A0-B5C0984A4208}" ShortID="1061052137">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_hit_01" ID="{1653703C-ED87-4BCA-B401-15169F8679BF}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_hit_01.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="859909606"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_hit_01" ID="{1653703C-ED87-4BCA-B401-15169F8679BF}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="Opening" ID="{6FD91543-C26C-4285-8E7D-0B5234A22EA4}" ShortID="51384622">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="btl_bp03_open_00" ID="{8C8E8817-34EC-4E35-8E71-AB63F748AC1E}" ShortID="487497718">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_open_00" ID="{ABC9D187-2863-4C7C-B988-582FAEBFC8B6}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_open_00.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="242800913"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_open_00" ID="{ABC9D187-2863-4C7C-B988-582FAEBFC8B6}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="Pass" ID="{79163E41-63B5-49E2-A27F-449551C545CF}" ShortID="392362632">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="btl_bp03_pass_00" ID="{F3CC2A5A-7CFE-48EF-BA72-5972B2FDEC13}" ShortID="159309777">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_pass_00" ID="{AB6B4BE7-BEEB-4403-BA9C-702799FA7C60}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_pass_00.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="219039586"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_pass_00" ID="{AB6B4BE7-BEEB-4403-BA9C-702799FA7C60}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="btl_bp03_pass_01" ID="{743B16D7-BD22-4505-9F82-F5C91DFF5CCB}" ShortID="901750343">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_pass_01" ID="{C509B4C4-AB3B-45CC-8BD0-D817C7FBC31E}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_pass_01.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="532483866"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_pass_01" ID="{C509B4C4-AB3B-45CC-8BD0-D817C7FBC31E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="Persona" ID="{BD75DA3C-F93B-4ADC-A01A-7F8E06F10129}" ShortID="496448842">
+									<PropertyList>
+										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="3"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="btl_bp03_per_00" ID="{1F7C9C33-5594-4E17-BF8D-8C587CC87755}" ShortID="809549852">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_per_00" ID="{FFBA1EA1-77D4-4D45-B66C-D2BB9935B9A1}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_per_00.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="157894832"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_per_00" ID="{FFBA1EA1-77D4-4D45-B66C-D2BB9935B9A1}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="btl_bp03_per_01" ID="{193CF7F6-197B-402F-AAD5-E3A398C3241E}" ShortID="102275785">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_per_01" ID="{A8D20ABA-6D95-46BE-883D-091A7D7CB014}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_per_01.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="702491483"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_per_01" ID="{A8D20ABA-6D95-46BE-883D-091A7D7CB014}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="Crit" ID="{71C253AF-8FFF-4C24-9D9E-C0DB75CF9A17}" ShortID="526797846">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="btl_bp03_crit_00" ID="{45BC074A-2D32-4B2E-95CE-4FB14EA5D88B}" ShortID="697692040">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_crit_00" ID="{D48340A0-4E14-4D36-818B-48FF79F6A976}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_crit_00.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="116631371"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_crit_00" ID="{D48340A0-4E14-4D36-818B-48FF79F6A976}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="btl_bp03_crit_01" ID="{AA48DBD9-C655-4390-92E6-0887907B61BB}" ShortID="358527430">
+											<PropertyList>
+												<Property Name="IsVoice" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="btl_bp03_crit_01" ID="{62F107E5-1C8D-4627-8A2C-63A00A36C791}">
+													<Language>English(US)</Language>
+													<AudioFile>btl_bp03_crit_01.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="617227992"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="btl_bp03_crit_01" ID="{62F107E5-1C8D-4627-8A2C-63A00A36C791}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+								</RandomSequenceContainer>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

@@ -244,6 +244,98 @@
 								</Event>
 							</ChildrenList>
 						</Folder>
+						<Folder Name="BP03" ID="{32977C87-C352-4240-8A6F-A4386EF4696C}" ShortID="261214688">
+							<ChildrenList>
+								<Event Name="BP03_BigHit" ID="{99B6BB12-A66C-4E9E-8C33-5D358487B8AD}">
+									<ChildrenList>
+										<Action Name="" ID="{87B238B8-41E6-4F1D-BBB5-0F6807FA8EAE}" ShortID="393671312">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="BigHit" ID="{BB3AEB3D-03BA-49EA-8B01-214977E68ECD}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP03_Hit" ID="{ACFCEF8D-146F-44C5-9917-40FA8403D8E3}">
+									<ChildrenList>
+										<Action Name="" ID="{0A51EA9D-58C0-4E90-A8D6-655E35876D5F}" ShortID="20855731">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Hit" ID="{FF867115-F135-4D68-B43A-55E1F190636E}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP03_Crit" ID="{36664259-594B-429A-830B-0A2AB10F685E}">
+									<ChildrenList>
+										<Action Name="" ID="{94F1BB89-5834-43C0-B94C-AB6F149CE7B6}" ShortID="221669054">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Crit" ID="{71C253AF-8FFF-4C24-9D9E-C0DB75CF9A17}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP03_Attack" ID="{0799CF5F-F9C9-4479-B255-B7780C8FF1B9}">
+									<ChildrenList>
+										<Action Name="" ID="{E857A9FF-4D35-474D-9536-B0DF53665B5F}" ShortID="289702068">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Attack" ID="{218AE288-CE2D-441A-BC06-2BF285DCA172}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP03_Pass" ID="{58D7EE41-6321-4F80-BE65-6A7A2CFBF1D9}">
+									<ChildrenList>
+										<Action Name="" ID="{40BD2DDE-050E-41B8-B98A-9DB5F5F19BF2}" ShortID="711689641">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Pass" ID="{79163E41-63B5-49E2-A27F-449551C545CF}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP03_Persona" ID="{35835594-E6EF-408B-9DAB-B455380AC207}">
+									<ChildrenList>
+										<Action Name="" ID="{C0CB96F8-524B-42B1-949E-1D79F53F9E67}" ShortID="796247256">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Persona" ID="{BD75DA3C-F93B-4ADC-A01A-7F8E06F10129}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP03_Die" ID="{1A5924C7-28FB-48CD-B7BC-2521161DB5C5}">
+									<ChildrenList>
+										<Action Name="" ID="{DFF7111F-171C-462E-9565-C0A7356DAA82}" ShortID="932997805">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Die" ID="{1CE7A46B-2364-414E-90F4-B4E2D3A7A95D}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP03_Opening" ID="{00E75810-B9E6-458B-A60A-C2C66FE1D67C}">
+									<ChildrenList>
+										<Action Name="" ID="{451C65FF-822F-4003-BCA5-F4A4B1BFA750}" ShortID="327919275">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Opening" ID="{6FD91543-C26C-4285-8E7D-0B5234A22EA4}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

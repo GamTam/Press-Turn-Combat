@@ -1,0 +1,267 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "337919244",
+    "Type": "User",
+    "GUID": "{F1450992-C06B-4D45-8D64-A505D0617531}",
+    "Language": "English(US)",
+    "Hash": "{02C6ED5E-A168-1FAC-B6B1-D48467AE8001}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\VOC\\BATTLE\\PLAYER\\BP03",
+    "ShortName": "BP03",
+    "Path": "English(US)/BP03.bnk",
+    "Media": [
+     {
+      "Id": "5193094",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_hit_00.wav",
+      "CachePath": "C4/{C42D814F-AF61-D346-263D-BF48721FDA03}.wem"
+     },
+     {
+      "Id": "65945467",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_atk_02.wav",
+      "CachePath": "B6/{B68CFAEF-CECD-4E04-0A66-7450222041B1}.wem"
+     },
+     {
+      "Id": "116631371",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_crit_00.wav",
+      "CachePath": "6D/{6DF08A19-08D5-2831-C466-DD5D10F5CE97}.wem"
+     },
+     {
+      "Id": "157894832",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_per_00.wav",
+      "CachePath": "3F/{3F22FC9A-28FD-23BE-E5D9-86C99A4D8E93}.wem"
+     },
+     {
+      "Id": "219039586",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_pass_00.wav",
+      "CachePath": "24/{247D56CB-B361-040E-88B5-B47A66D48674}.wem"
+     },
+     {
+      "Id": "242800913",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_open_00.wav",
+      "CachePath": "1B/{1B479D28-D09E-D833-B8EB-E9FDB653F46C}.wem"
+     },
+     {
+      "Id": "532483866",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_pass_01.wav",
+      "CachePath": "C3/{C36BC316-98E8-2F4C-414D-6C4857AC4371}.wem"
+     },
+     {
+      "Id": "617227992",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_crit_01.wav",
+      "CachePath": "19/{196E3804-91F0-5B49-F30C-D81907521E40}.wem"
+     },
+     {
+      "Id": "673010893",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_atk_00.wav",
+      "CachePath": "08/{08279173-56A9-1995-DF42-630C9FE7225D}.wem"
+     },
+     {
+      "Id": "702491483",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_per_01.wav",
+      "CachePath": "FE/{FE189D1B-F29B-F919-6793-46CEE8F17A1B}.wem"
+     },
+     {
+      "Id": "859909606",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_hit_01.wav",
+      "CachePath": "8F/{8F0AD79E-2A66-6FE1-4B50-6314D5CE4710}.wem"
+     },
+     {
+      "Id": "879556798",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_atk_01.wav",
+      "CachePath": "26/{2605DA25-6C29-CB7C-A9A0-DED3CF21D9B8}.wem"
+     },
+     {
+      "Id": "924689701",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_bp03_bigHit_00.wav",
+      "CachePath": "26/{26CCDED1-1BA7-2DD9-D860-46D088B8B14F}.wem"
+     },
+     {
+      "Id": "954535367",
+      "Language": "English(US)",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btL_bp03_die_00.wav",
+      "CachePath": "3F/{3FC4C434-CD43-5BEB-3378-532358DEA9F1}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2401856131",
+      "Name": "BP03_Attack",
+      "ObjectPath": "\\Events\\VOC\\BATTLE\\BP03\\BP03_Attack",
+      "GUID": "{0799CF5F-F9C9-4479-B255-B7780C8FF1B9}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.36571428",
+      "DurationMax": "1.2165079",
+      "MediaRefs": [
+       {
+        "Id": "65945467"
+       },
+       {
+        "Id": "673010893"
+       },
+       {
+        "Id": "879556798"
+       }
+      ]
+     },
+     {
+      "Id": "208340094",
+      "Name": "BP03_BigHit",
+      "ObjectPath": "\\Events\\VOC\\BATTLE\\BP03\\BP03_BigHit",
+      "GUID": "{99B6BB12-A66C-4E9E-8C33-5D358487B8AD}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.775873",
+      "DurationMax": "2.775873",
+      "MediaRefs": [
+       {
+        "Id": "924689701"
+       }
+      ]
+     },
+     {
+      "Id": "1042044859",
+      "Name": "BP03_Crit",
+      "ObjectPath": "\\Events\\VOC\\BATTLE\\BP03\\BP03_Crit",
+      "GUID": "{36664259-594B-429A-830B-0A2AB10F685E}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.79873013",
+      "DurationMax": "0.81396824",
+      "MediaRefs": [
+       {
+        "Id": "116631371"
+       },
+       {
+        "Id": "617227992"
+       }
+      ]
+     },
+     {
+      "Id": "2594639079",
+      "Name": "BP03_Die",
+      "ObjectPath": "\\Events\\VOC\\BATTLE\\BP03\\BP03_Die",
+      "GUID": "{1A5924C7-28FB-48CD-B7BC-2521161DB5C5}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.1663492",
+      "DurationMax": "2.1663492",
+      "MediaRefs": [
+       {
+        "Id": "954535367"
+       }
+      ]
+     },
+     {
+      "Id": "1924225682",
+      "Name": "BP03_Hit",
+      "ObjectPath": "\\Events\\VOC\\BATTLE\\BP03\\BP03_Hit",
+      "GUID": "{ACFCEF8D-146F-44C5-9917-40FA8403D8E3}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.60952383",
+      "DurationMax": "0.6933333",
+      "MediaRefs": [
+       {
+        "Id": "5193094"
+       },
+       {
+        "Id": "859909606"
+       }
+      ]
+     },
+     {
+      "Id": "978022529",
+      "Name": "BP03_Opening",
+      "ObjectPath": "\\Events\\VOC\\BATTLE\\BP03\\BP03_Opening",
+      "GUID": "{00E75810-B9E6-458B-A60A-C2C66FE1D67C}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.1955554",
+      "DurationMax": "2.1955554",
+      "MediaRefs": [
+       {
+        "Id": "242800913"
+       }
+      ]
+     },
+     {
+      "Id": "2296224348",
+      "Name": "BP03_Pass",
+      "ObjectPath": "\\Events\\VOC\\BATTLE\\BP03\\BP03_Pass",
+      "GUID": "{58D7EE41-6321-4F80-BE65-6A7A2CFBF1D9}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.996916",
+      "DurationMax": "2.3219955",
+      "MediaRefs": [
+       {
+        "Id": "219039586"
+       },
+       {
+        "Id": "532483866"
+       }
+      ]
+     },
+     {
+      "Id": "2925834997",
+      "Name": "BP03_Persona",
+      "ObjectPath": "\\Events\\VOC\\BATTLE\\BP03\\BP03_Persona",
+      "GUID": "{35835594-E6EF-408B-9DAB-B455380AC207}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.72507936",
+      "DurationMax": "1.0285715",
+      "MediaRefs": [
+       {
+        "Id": "157894832"
+       },
+       {
+        "Id": "702491483"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{69F209F4-A9BE-6A21-C0E2-A958A61AC76E}"
+ }
+}

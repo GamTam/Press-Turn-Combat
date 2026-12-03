@@ -30,6 +30,13 @@
 											<ObjectExclusionList/>
 											<GameSyncExclusionList/>
 										</SoundBank>
+										<SoundBank Name="BP03" ID="{F1450992-C06B-4D45-8D64-A505D0617531}">
+											<ObjectInclusionList>
+												<ObjectRef Name="BP03" ID="{32977C87-C352-4240-8A6F-A4386EF4696C}" WorkUnitID="{FD6CF01A-81C8-4BD9-B1E1-31C473274A9D}" Origin="Manual" Filter="7"/>
+											</ObjectInclusionList>
+											<ObjectExclusionList/>
+											<GameSyncExclusionList/>
+										</SoundBank>
 									</ChildrenList>
 								</Folder>
 							</ChildrenList>

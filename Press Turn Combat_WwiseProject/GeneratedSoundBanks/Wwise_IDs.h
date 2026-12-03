@@ -34,6 +34,14 @@ namespace AK
         static const AkUniqueID BP02_OPENING = 3822017080U;
         static const AkUniqueID BP02_PASS = 2002641387U;
         static const AkUniqueID BP02_PERSONA = 2875378492U;
+        static const AkUniqueID BP03_ATTACK = 2401856131U;
+        static const AkUniqueID BP03_BIGHIT = 208340094U;
+        static const AkUniqueID BP03_CRIT = 1042044859U;
+        static const AkUniqueID BP03_DIE = 2594639079U;
+        static const AkUniqueID BP03_HIT = 1924225682U;
+        static const AkUniqueID BP03_OPENING = 978022529U;
+        static const AkUniqueID BP03_PASS = 2296224348U;
+        static const AkUniqueID BP03_PERSONA = 2925834997U;
         static const AkUniqueID EN01_ATTACK = 1527952784U;
         static const AkUniqueID EN01_DIE = 4191291246U;
         static const AkUniqueID EN01_HIT = 32516291U;
@@ -51,6 +59,7 @@ namespace AK
         static const AkUniqueID INIT = 1355168291U;
         static const AkUniqueID BP01 = 337919246U;
         static const AkUniqueID BP02 = 337919245U;
+        static const AkUniqueID BP03 = 337919244U;
         static const AkUniqueID EN01 = 3294809345U;
         static const AkUniqueID MENU = 2607556080U;
         static const AkUniqueID MUS = 712897226U;

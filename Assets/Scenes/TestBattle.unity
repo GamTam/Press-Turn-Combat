@@ -977,7 +977,7 @@ GameObject:
   - component: {fileID: 214900171}
   - component: {fileID: 214900170}
   m_Layer: 0
-  m_Name: Fighter 2
+  m_Name: Fighter 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1154,7 +1154,7 @@ Transform:
   m_GameObject: {fileID: 214900169}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.75799996, y: 0, z: -0.82400006}
+  m_LocalPosition: {x: -0.35799998, y: 0, z: -1.1940001}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2673,6 +2673,98 @@ MonoBehaviour:
   scalingFactor: 1
   m_posOffsetData: {fileID: 0}
   listenerMask: 1
+--- !u!1 &529684206
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 529684207}
+  - component: {fileID: 529684208}
+  m_Layer: 0
+  m_Name: Sprite
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &529684207
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 529684206}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1994903677}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &529684208
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 529684206}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: ea7e79579aae9b742bba40cec4ba2983, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 0413d9e323ec0f34ebd107e0409dc067, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.52, y: 0.57}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!1 &590231274
 GameObject:
   m_ObjectHideFlags: 0
@@ -3872,7 +3964,7 @@ GameObject:
   - component: {fileID: 1038024316}
   - component: {fileID: 1038024315}
   m_Layer: 0
-  m_Name: Fighter 1
+  m_Name: Fighter 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3887,7 +3979,7 @@ Transform:
   m_GameObject: {fileID: 1038024312}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.268, y: 0, z: -0.44400007}
+  m_LocalPosition: {x: -0.79800004, y: 0, z: -0.84400004}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4060,7 +4152,7 @@ Animator:
   m_GameObject: {fileID: 1038024312}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 9842786e1eabd854590d4c5f3e090cb6, type: 2}
+  m_Controller: {fileID: 9100000, guid: 9e248462650800647ad5d278ad87586c, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -4404,6 +4496,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   _party:
+  - {fileID: 1994903674}
   - {fileID: 1038024315}
   - {fileID: 214900170}
   _playerTeam: 1
@@ -7276,6 +7369,221 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
   m_Padding: {x: 1.6, y: 0, z: 0, w: 0}
   m_Softness: {x: 0, y: 154}
+--- !u!1 &1994903673
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1994903677}
+  - component: {fileID: 1994903676}
+  - component: {fileID: 1994903675}
+  - component: {fileID: 1994903674}
+  m_Layer: 0
+  m_Name: 'Fighter 1 '
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1994903674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994903673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30ad01cc4f78f974db32f148acea701e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HumanControlledFighter
+  _stats:
+    Name: Leth Castello
+    MaxHP: 247
+    MaxMP: 100
+    BaseAttackType: 4
+    BaseAffinities:
+    - key: 512
+      value: 1
+    - key: 16
+      value: 2
+    - key: 32
+      value: 1
+    - key: 256
+      value: 3
+    - key: 64
+      value: 2
+    STR: 10
+    MAG: 8
+    END: 3
+    AGI: 6
+    LUK: 8
+    Skills:
+    - Name: Agilao
+      CostAmount: 4
+      CostsHP: 0
+      BaseDamage: 50
+      UseMagForDamageCalc: 1
+      ElementType: 16
+      Multihit: 0
+      Healing: 0
+      BuffType: 0
+      BuffStats: 0
+      HowManyBuffTiers: 0
+      StatusEffect: 0
+      StatusEffectChance: 0
+      PhysCharge: 0
+      MagCharge: 0
+      PressTurnsToAdd: 
+    - Name: Maragilao
+      CostAmount: 18
+      CostsHP: 0
+      BaseDamage: 50
+      UseMagForDamageCalc: 1
+      ElementType: 16
+      Multihit: 1
+      Healing: 0
+      BuffType: 0
+      BuffStats: 0
+      HowManyBuffTiers: 0
+      StatusEffect: 0
+      StatusEffectChance: 0
+      PhysCharge: 0
+      MagCharge: 0
+      PressTurnsToAdd: 
+    - Name: Blade of Fury
+      CostAmount: 24
+      CostsHP: 1
+      BaseDamage: 40
+      UseMagForDamageCalc: 0
+      ElementType: 4
+      Multihit: 1
+      Healing: 0
+      BuffType: 0
+      BuffStats: 0
+      HowManyBuffTiers: 0
+      StatusEffect: 0
+      StatusEffectChance: 0
+      PhysCharge: 0
+      MagCharge: 0
+      PressTurnsToAdd: 
+  _HP: 0
+  _MP: 0
+  _timeBetweenMultihitAttacks: 0.1
+  _currentStatusEffect: 0
+  _animator: {fileID: 0}
+  _reticleTarget: {fileID: 0}
+  _uihpContainer: {fileID: 0}
+  _battleOpenVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: a653346fb4f72b54789c4507366a9061, type: 2}
+  _attackVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: dba4da413aacfee4b8e7abfe73a85957, type: 2}
+  _bigAttackVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 3694b4ed0b2e7a24787ee90513365fb9, type: 2}
+  _skillVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 80b4734fce68494449aa2bbbf769d21c, type: 2}
+  _signatureSkillVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
+  _guardVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: fc9bde6966621ae4e80d3c77bdd06e17, type: 2}
+  _hitVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: a7720e52cc00b6f4e8b7d5de96fb021e, type: 2}
+  _bigHitVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 8184b31c8e8d35f4a95970506d6a82d8, type: 2}
+  _itemVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: fc9bde6966621ae4e80d3c77bdd06e17, type: 2}
+  _dieVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 249cab77135452b4491c2d783c7587bb, type: 2}
+  _reviveVoiceline:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 0}
+--- !u!114 &1994903675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994903673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e265098050b59a44d9a1362499965403, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkBank
+  triggerList: f7e1664ci
+  useOtherObject: 0
+  data:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: e62a5af20b2aee240ad9315c3f1b5d1b, type: 2}
+  decodeBank: 0
+  overrideLoadSetting: 0
+  loadAsynchronous: 0
+  saveDecodedBank: 0
+  unloadTriggerList: 958ca0eai
+  bankNameInternal: 
+  valueGuidInternal: 
+--- !u!95 &1994903676
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994903673}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9842786e1eabd854590d4c5f3e090cb6, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!4 &1994903677
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994903673}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.1980001, y: 0, z: -0.4140001}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 529684207}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1996927560
 GameObject:
   m_ObjectHideFlags: 0
@@ -7783,6 +8091,7 @@ SceneRoots:
   - {fileID: 292162912}
   - {fileID: 340858524}
   - {fileID: 309012164}
+  - {fileID: 1994903677}
   - {fileID: 1038024314}
   - {fileID: 214900173}
   - {fileID: 1675023973}
