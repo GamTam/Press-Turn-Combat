@@ -40,6 +40,51 @@
 						</Event>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="BATTLE" ID="{3025D778-03B9-47BE-B59C-8FE7626E16D1}" ShortID="462467994">
+					<ChildrenList>
+						<Folder Name="ENEMY" ID="{F1EA0960-43E6-40A5-AD0C-8DFF6C6F9264}" ShortID="340961850">
+							<ChildrenList>
+								<Folder Name="EN01" ID="{DFCCE912-4F79-461E-AA4F-198624892CBF}" ShortID="610645961">
+									<ChildrenList>
+										<Event Name="EN01_Attack" ID="{5F35196F-A97F-4DE8-B4CB-B4EFFC0AF4B6}">
+											<ChildrenList>
+												<Action Name="" ID="{2BFCD9BE-EE66-464B-9DD8-28E5C8072E12}" ShortID="82734196">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Attack" ID="{ECA51806-A140-4BEF-84E8-A947613C3291}" WorkUnitID="{17237E90-A5DC-483A-8A73-BFDE2F144D75}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="EN01_Die" ID="{3B771089-1B4B-4B87-BED8-16762DE91173}">
+											<ChildrenList>
+												<Action Name="" ID="{3C3ABAEE-281A-41B7-945C-FF03D4583836}" ShortID="227349399">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Die" ID="{21708EF7-85B7-4F7C-BA46-2D5276DE1C6F}" WorkUnitID="{17237E90-A5DC-483A-8A73-BFDE2F144D75}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="EN01_Hit" ID="{D01538B4-516A-4145-8873-9AAC567344E9}">
+											<ChildrenList>
+												<Action Name="" ID="{0DDD6BA1-4A6D-4897-A6B2-2241D2E156AD}" ShortID="213407546">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Hit" ID="{73EDBD6D-8B9A-4160-9225-BF0AABF5DED5}" WorkUnitID="{17237E90-A5DC-483A-8A73-BFDE2F144D75}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+									</ChildrenList>
+								</Folder>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

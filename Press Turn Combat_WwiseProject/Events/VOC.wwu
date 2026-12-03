@@ -73,6 +73,83 @@
 										</Action>
 									</ChildrenList>
 								</Event>
+								<Event Name="BP01_DoorsOfHades" ID="{BA99036E-6C50-45FB-8291-32076BD0068A}">
+									<ChildrenList>
+										<Action Name="" ID="{AB1D87BF-616F-4718-AD27-D2737E59EBAD}" ShortID="906240324">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Doors of Hades" ID="{DA6D0504-DFCE-4691-B9AB-3305315B5FF8}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP01_Pass" ID="{3A557F22-9222-45CC-9B4A-ACFBCEAA9354}">
+									<ChildrenList>
+										<Action Name="" ID="{65D70821-E22B-486E-B13C-FC376C852F86}" ShortID="374705687">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Pass" ID="{222FBC61-9167-4810-84AD-F6DB8FDE7FE3}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP01_OpenBoss" ID="{042F71E3-9154-4602-A576-619A46F5F267}">
+									<ChildrenList>
+										<Action Name="" ID="{13590ABF-7A77-4D32-9115-B1CCD2B3C1C2}" ShortID="920762249">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Open Boss" ID="{A048E4DA-0FF7-474C-B4AD-59AD0FE3C741}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP01_OpenStrong" ID="{28D135F4-4E23-4A9B-BE7A-01C3B878ECCF}">
+									<ChildrenList>
+										<Action Name="" ID="{90869487-9714-4215-9266-1CC480CFA1F7}" ShortID="627282118">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Open Strong" ID="{E5AA0B58-2068-43EA-9C3B-39E4E8833DF0}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP01_Item" ID="{EF1BE717-9E2F-49DA-8277-9A031BEA2727}">
+									<ChildrenList>
+										<Action Name="" ID="{794FC600-7BEE-476A-A060-1CBB84B444DF}" ShortID="21367297">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Item" ID="{DA3C9F1F-B427-4495-8D2C-74D9913BA8C1}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP01_Open" ID="{9DD073A6-0670-48A8-ABFC-9E9D33324788}">
+									<ChildrenList>
+										<Action Name="" ID="{DC1073D0-8639-41FB-AF53-ADE7F76B1079}" ShortID="334104229">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Opening" ID="{CA174D27-10FF-4AF4-B8C9-81FD29821E91}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BP01_Revive" ID="{97C2EC67-5356-4FCE-9993-1BF51DFE2AEC}">
+									<ChildrenList>
+										<Action Name="" ID="{926C71FD-2B4C-49D0-ACB2-3FDA0DB5D397}" ShortID="174237767">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Revive" ID="{FFF092FD-913E-4052-BE6C-901B96CED09D}" WorkUnitID="{A34AF07C-7F8F-4BF6-BEF4-AEF3585C2F2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
 							</ChildrenList>
 						</Folder>
 						<Folder Name="BP02" ID="{4364B2EB-0A7A-481C-8B50-0BEABA16A2DF}" ShortID="29443519">

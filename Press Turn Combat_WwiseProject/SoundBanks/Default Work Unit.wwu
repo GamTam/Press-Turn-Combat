@@ -10,13 +10,6 @@
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>
 				</SoundBank>
-				<SoundBank Name="SFX" ID="{FD3E8018-56F2-4845-81AF-1AD393A43AA8}">
-					<ObjectInclusionList>
-						<ObjectRef Name="SND" ID="{7D77DB18-6742-4D8A-9FB4-E57B643FD420}" WorkUnitID="{7D77DB18-6742-4D8A-9FB4-E57B643FD420}" Origin="Manual" Filter="7"/>
-					</ObjectInclusionList>
-					<ObjectExclusionList/>
-					<GameSyncExclusionList/>
-				</SoundBank>
 				<Folder Name="VOC" ID="{0F7D0EB5-1A20-46B9-B850-6DECA23FCE66}" ShortID="599372883">
 					<ChildrenList>
 						<Folder Name="BATTLE" ID="{32886C01-96C3-420C-B299-B1FFCCE17A1D}" ShortID="459346573">
@@ -33,6 +26,32 @@
 										<SoundBank Name="BP02" ID="{302F44A4-7E23-4F05-B48A-F14A10D91BA4}">
 											<ObjectInclusionList>
 												<ObjectRef Name="BP02" ID="{4364B2EB-0A7A-481C-8B50-0BEABA16A2DF}" WorkUnitID="{FD6CF01A-81C8-4BD9-B1E1-31C473274A9D}" Origin="Manual" Filter="7"/>
+											</ObjectInclusionList>
+											<ObjectExclusionList/>
+											<GameSyncExclusionList/>
+										</SoundBank>
+									</ChildrenList>
+								</Folder>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="SFX" ID="{5CF25D61-A2AA-4333-98F3-B6896EE2CF2A}" ShortID="662445197">
+					<ChildrenList>
+						<SoundBank Name="MENU" ID="{FD3E8018-56F2-4845-81AF-1AD393A43AA8}">
+							<ObjectInclusionList>
+								<ObjectRef Name="MENU" ID="{D01B99ED-CDD6-4FE5-9E2E-8FDAB2865B0B}" WorkUnitID="{7D77DB18-6742-4D8A-9FB4-E57B643FD420}" Origin="Manual" Filter="7"/>
+							</ObjectInclusionList>
+							<ObjectExclusionList/>
+							<GameSyncExclusionList/>
+						</SoundBank>
+						<Folder Name="BATTLE" ID="{66E015B5-36FB-42EC-B143-4325C8510FB5}" ShortID="471155345">
+							<ChildrenList>
+								<Folder Name="ENEMY" ID="{7907C986-FE5E-4412-9CF3-4F9E013CE245}" ShortID="905815164">
+									<ChildrenList>
+										<SoundBank Name="EN01" ID="{D6C14216-8872-45E0-8085-940E97DBD150}">
+											<ObjectInclusionList>
+												<ObjectRef Name="EN01" ID="{DFCCE912-4F79-461E-AA4F-198624892CBF}" WorkUnitID="{7D77DB18-6742-4D8A-9FB4-E57B643FD420}" Origin="Manual" Filter="7"/>
 											</ObjectInclusionList>
 											<ObjectExclusionList/>
 											<GameSyncExclusionList/>

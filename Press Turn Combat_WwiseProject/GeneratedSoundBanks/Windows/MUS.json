@@ -10,11 +10,27 @@
     "Type": "User",
     "GUID": "{1C4451CE-8B1E-4300-AA56-B19EC5B6E403}",
     "Language": "SFX",
-    "Hash": "{EF859EF9-1993-89CB-B517-3FB81D80ABD0}",
+    "Hash": "{D8CDA815-C81E-947D-2600-103B4153A97E}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\MUS",
     "ShortName": "MUS",
     "Path": "MUS.bnk",
     "Media": [
+     {
+      "Id": "6690113",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUS_Nazis_loop.wav",
+      "CachePath": "13/{133B1920-1954-8C53-0111-5F3D098692B0}.wem"
+     },
+     {
+      "Id": "348115230",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUS_Nazis_intro.wav",
+      "CachePath": "1C/{1C6CEC21-B679-69B3-B28B-D91187F3DDFA}.wem"
+     },
      {
       "Id": "921487217",
       "Language": "SFX",
@@ -56,10 +72,35 @@
         "Id": "921487217"
        }
       ]
+     },
+     {
+      "Id": "2704394841",
+      "Name": "MUS_Nazis_Play",
+      "ObjectPath": "\\Events\\MUS\\MUS_Nazis_Play",
+      "GUID": "{DD481118-207F-4228-8138-899CE4A8D863}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "6690113"
+       },
+       {
+        "Id": "348115230"
+       }
+      ]
+     },
+     {
+      "Id": "1041965727",
+      "Name": "MUS_Nazis_Stop",
+      "ObjectPath": "\\Events\\MUS\\MUS_Nazis_Stop",
+      "GUID": "{1BDEFA32-477E-422E-A5C8-FA0FD2AADDE1}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
      }
     ]
    }
   ],
-  "FileHash": "{FDC86144-6516-E0D1-F856-46D040A69669}"
+  "FileHash": "{AAA2D00B-DE68-0969-9050-5111E94E93A5}"
  }
 }

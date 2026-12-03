@@ -25,6 +25,31 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="MUS_Nazis_Stop" ID="{1BDEFA32-477E-422E-A5C8-FA0FD2AADDE1}">
+					<ChildrenList>
+						<Action Name="" ID="{C8BA684D-056D-4B4F-8072-846DD5CA31A0}" ShortID="735096945">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_Nazis" ID="{C1D78231-504D-4E32-80A6-09049C60C874}" WorkUnitID="{E9E35A5B-BD37-4487-B1AC-004FE9573325}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="MUS_Nazis_Play" ID="{DD481118-207F-4228-8138-899CE4A8D863}">
+					<ChildrenList>
+						<Action Name="" ID="{755B799D-6D34-4D45-B64E-1E091FC352C8}" ShortID="818996822">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_Nazis" ID="{C1D78231-504D-4E32-80A6-09049C60C874}" WorkUnitID="{E9E35A5B-BD37-4487-B1AC-004FE9573325}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

@@ -73,6 +73,251 @@
 						</Sound>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="BATTLE" ID="{9F25DD66-D6CD-44C8-9ADF-5D63102DF19B}" ShortID="51138712">
+					<ChildrenList>
+						<Folder Name="ENEMY" ID="{01F51E2F-E417-4BB8-AA89-35184F10FDFB}" ShortID="1053829140">
+							<ChildrenList>
+								<Folder Name="EN01" ID="{30935DD4-B4DC-4B80-A728-39D9875968E7}" ShortID="850453637">
+									<ChildrenList>
+										<RandomSequenceContainer Name="Attack" ID="{ECA51806-A140-4BEF-84E8-A947613C3291}" ShortID="224035759">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-1</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<Sound Name="btl_en01_atk_00" ID="{4505C982-B9B8-494C-961C-9D11AB2E175D}" ShortID="247266088">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="btl_en01_atk_00" ID="{CCB0122D-D93F-4543-AEC1-DE9DBD9DE310}">
+															<Language>SFX</Language>
+															<AudioFile>btl_en01_atk_00.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="606881319"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="btl_en01_atk_00" ID="{CCB0122D-D93F-4543-AEC1-DE9DBD9DE310}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="btl_en01_atk_01" ID="{F7FAD539-4C50-4169-ACAE-FB7BDF6B100C}" ShortID="938324255">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="btl_en01_atk_01" ID="{27DB5C21-50A6-4B25-B262-CE7E96E844AA}">
+															<Language>SFX</Language>
+															<AudioFile>btl_en01_atk_01.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="704677976"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="btl_en01_atk_01" ID="{27DB5C21-50A6-4B25-B262-CE7E96E844AA}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="btl_en01_atk_02" ID="{1C46FEDA-6596-48C5-BB7A-7EC4E9A81C5B}" ShortID="103909980">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="btl_en01_atk_02" ID="{DEBD7597-B4C6-4902-8760-17D93A08C6BC}">
+															<Language>SFX</Language>
+															<AudioFile>btl_en01_atk_02.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="499476120"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="btl_en01_atk_02" ID="{DEBD7597-B4C6-4902-8760-17D93A08C6BC}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="btl_en01_atk_03" ID="{76352CB5-276A-4F36-B84C-DF52641AC693}" ShortID="353249932">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="btl_en01_atk_03" ID="{D8683D20-6720-42F9-98A4-FE1149ACCB27}">
+															<Language>SFX</Language>
+															<AudioFile>btl_en01_atk_03.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="884159187"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="btl_en01_atk_03" ID="{D8683D20-6720-42F9-98A4-FE1149ACCB27}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+											</ChildrenList>
+										</RandomSequenceContainer>
+										<RandomSequenceContainer Name="Hit" ID="{73EDBD6D-8B9A-4160-9225-BF0AABF5DED5}" ShortID="384750236">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-1</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<Sound Name="btl_en01_hit_00" ID="{0CF925B0-E345-40CA-89CC-028E67FE5797}" ShortID="777218454">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="btl_en01_hit_00" ID="{3288E9A6-D739-4682-B203-718FD5194595}">
+															<Language>SFX</Language>
+															<AudioFile>btl_en01_hit_00.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="16079584"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="btl_en01_hit_00" ID="{3288E9A6-D739-4682-B203-718FD5194595}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="btl_en01_hit_01" ID="{C9AB0276-A5A1-4007-AE0F-B20050D3BF6D}" ShortID="740978482">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="btl_en01_hit_01" ID="{E1907230-FF44-41F3-AE54-C9469D39D110}">
+															<Language>SFX</Language>
+															<AudioFile>btl_en01_hit_01.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="624596033"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="btl_en01_hit_01" ID="{E1907230-FF44-41F3-AE54-C9469D39D110}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+											</ChildrenList>
+										</RandomSequenceContainer>
+										<RandomSequenceContainer Name="Die" ID="{21708EF7-85B7-4F7C-BA46-2D5276DE1C6F}" ShortID="58025597">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>-1</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<Sound Name="btl_en01_die_00" ID="{0A4E332D-B073-4681-975C-248B23D33FA4}" ShortID="260497108">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="btl_en01_die_00" ID="{E2BDBC4A-EADC-4530-961C-A525E3B240B7}">
+															<Language>SFX</Language>
+															<AudioFile>btl_en01_die_00.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="594923400"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="btl_en01_die_00" ID="{E2BDBC4A-EADC-4530-961C-A525E3B240B7}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="btl_en01_die_01" ID="{04F9F1A7-E20E-4025-BC93-19ABBC32C328}" ShortID="885685549">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="btl_en01_die_01" ID="{3A895948-1A3E-4AAD-9641-4AA9F36214D4}">
+															<Language>SFX</Language>
+															<AudioFile>btl_en01_die_01.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="140881386"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="btl_en01_die_01" ID="{3A895948-1A3E-4AAD-9641-4AA9F36214D4}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+											</ChildrenList>
+										</RandomSequenceContainer>
+									</ChildrenList>
+								</Folder>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Containers>

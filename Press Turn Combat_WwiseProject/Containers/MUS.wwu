@@ -332,7 +332,31 @@
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
-								<MusicPlaylistItem Name="" ID="{51CD6C6F-8D56-48A7-B4A9-8F0B4F6ACCC3}" ShortID="54000294"/>
+								<MusicPlaylistItem Name="" ID="{51CD6C6F-8D56-48A7-B4A9-8F0B4F6ACCC3}" ShortID="54000294">
+									<ChildrenList>
+										<MusicPlaylistItem Name="" ID="{75D6F93F-5120-44B8-8D5F-E56B1373E023}" ShortID="29950255">
+											<PropertyList>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="MUS_Nazis_intro" ID="{BF11120E-48A3-42BD-8BB2-45FDC15813B5}" WorkUnitID="{E9E35A5B-BD37-4487-B1AC-004FE9573325}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+										<MusicPlaylistItem Name="" ID="{7D2C8C08-D9A6-4178-84C9-320D429757B2}" ShortID="699549261">
+											<PropertyList>
+												<Property Name="LoopCount" Type="int16" Value="0"/>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="MUS_Nazis_loop" ID="{F6DB171B-6E31-46E2-BE24-74813420D5BD}" WorkUnitID="{E9E35A5B-BD37-4487-B1AC-004FE9573325}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+									</ChildrenList>
+								</MusicPlaylistItem>
 							</Custom>
 						</Reference>
 						<Reference Name="TransitionRoot">
@@ -351,6 +375,148 @@
 							</Custom>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<MusicSegment Name="MUS_Nazis_intro" ID="{BF11120E-48A3-42BD-8BB2-45FDC15813B5}" ShortID="978459618">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="26452.380952381"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="MUS_Nazis_intro" ID="{C32FAFF8-F9FC-45BF-9742-4BB9DC042CA3}" ShortID="749035817">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{2E529340-5B6C-4C32-8A48-90F6F7A2BDD6}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="MUS_Nazis_intro" ID="{FF5F7CC3-8E2E-4A82-BAAB-F9A936162CEF}">
+											<Language>SFX</Language>
+											<AudioFile>MUS_Nazis_intro.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="348115230"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{FBA4EDFF-4935-4770-872B-2C7FE4041712}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="MUS_Nazis_intro" ID="{E4416126-98A6-405A-8C3A-C8CE2B90E86E}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="26452.380952381"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="MUS_Nazis_intro" ID="{FF5F7CC3-8E2E-4A82-BAAB-F9A936162CEF}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<MusicCue Name="Entry Cue" ID="{78CB5579-50B7-444D-B931-7D93C9B0D0FA}"/>
+									<MusicCue Name="Exit Cue" ID="{6C9CABEE-DAB5-4E01-A314-3E830FB82513}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="26452.380952381"/>
+										</PropertyList>
+									</MusicCue>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="MUS_Nazis_loop" ID="{F6DB171B-6E31-46E2-BE24-74813420D5BD}" ShortID="608591157">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="106660.793650794"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{28196713-36DB-4613-8E81-08F05D2A0618}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="MUS_Nazis_loop" ID="{583650BB-4F21-4F50-BFF3-44F67E8C658D}" ShortID="340412966">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{6128AE06-BA07-4E92-9E02-14C7A29C82E9}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{1E4D2A7A-A214-4A79-8D3A-D3CE96C3147F}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="MUS_Nazis_loop" ID="{66EF4FE9-6B24-4872-B593-D1EA84BCFBFA}">
+											<Language>SFX</Language>
+											<AudioFile>MUS_Nazis_loop.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="6690113"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<MusicTrackSequence Name="" ID="{0F3759EF-AA61-4E93-A02B-DCD185C5EFC0}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<MusicClip Name="MUS_Nazis_loop" ID="{D1B9A2E5-DF81-4BF7-998D-9A89D269B197}">
+															<PropertyList>
+																<Property Name="EndTrimOffset" Type="Real64" Value="106660.793650794"/>
+																<Property Name="FadeInMode" Type="int16" Value="0"/>
+																<Property Name="FadeOutMode" Type="int16" Value="0"/>
+															</PropertyList>
+															<AudioSourceRef Name="MUS_Nazis_loop" ID="{66EF4FE9-6B24-4872-B593-D1EA84BCFBFA}"/>
+														</MusicClip>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<MusicCue Name="Entry Cue" ID="{20B0E7B3-08F8-423C-A054-41402BBAA8E2}"/>
+									<MusicCue Name="Exit Cue" ID="{D1B6A090-5A80-4B9A-9B8D-9B886E0B5D05}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="106660.793650794"/>
+										</PropertyList>
+									</MusicCue>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+					</ChildrenList>
 				</MusicPlaylistContainer>
 				<MusicPlaylistContainer Name="MUS_Battle" ID="{6D45C44A-C00E-47E9-B74C-6F8AEDDF6817}" ShortID="674711988">
 					<PropertyList>

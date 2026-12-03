@@ -10,6 +10,7 @@ public class FighterTeam : MonoBehaviour
     private int _actingPartyMember;
     
     public List<Fighter> PartyMembers => _party;
+    public bool PlayerTeam => _playerTeam;
     
     private void Start()
     {

@@ -1,0 +1,12 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1041965727	MUS_Nazis_Stop			\MUS\MUS_Nazis_Stop	
+	1347354028	MUS_Battle_play			\MUS\MUS_Battle_play	
+	2704394841	MUS_Nazis_Play			\MUS\MUS_Nazis_Play	
+	3718607153	MUS_FinalBoss_play			\MUS\MUS_FinalBoss_play	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	6690113	MUS_Nazis_loop	.cache\13\{133B1920-1954-8C53-0111-5F3D098692B0}.wem		\Containers\MUS\MUS_Nazis\MUS_Nazis_loop\MUS_Nazis_loop		18815060
+	348115230	MUS_Nazis_intro	.cache\1C\{1C6CEC21-B679-69B3-B28B-D91187F3DDFA}.wem		\Containers\MUS\MUS_Nazis\MUS_Nazis_intro\MUS_Nazis_intro		4666296
+	921487217	Persona 2 Final Boss DUAL MIX	.cache\8C\{8CCE4660-4C8E-4B50-B8DB-DA59C7CE030D}.wem		\Containers\MUS\MUS_FinalBoss\loop\Persona 2 Final Boss DUAL MIX		15305620
+	1066084609	Battle	.cache\C9\{C9BC7827-A589-F630-F453-58CC72C23C10}.wem		\Containers\MUS\MUS_Battle\loop\Battle		26416896
+

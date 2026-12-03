@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 79f28a4687fbd4a4fb864fa725fff475, type: 3}
   m_Name: FD3E8018-56F2-4845-81AF-1AD393A43AA8
   m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseBankReference
-  objectName: SFX
-  id: 393239870
+  objectName: MENU
+  id: 2607556080
   guid: FD3E8018-56F2-4845-81AF-1AD393A43AA8

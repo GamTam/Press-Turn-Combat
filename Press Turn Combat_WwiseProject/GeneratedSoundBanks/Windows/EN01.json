@@ -1,0 +1,146 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "3294809345",
+    "Type": "User",
+    "GUID": "{D6C14216-8872-45E0-8085-940E97DBD150}",
+    "Language": "SFX",
+    "Hash": "{DBEEC113-92CB-3A1F-7110-8A8356B3BC66}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\SFX\\BATTLE\\ENEMY\\EN01",
+    "ShortName": "EN01",
+    "Path": "EN01.bnk",
+    "Media": [
+     {
+      "Id": "16079584",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_en01_hit_00.wav",
+      "CachePath": "39/{39DBFDFD-B1E6-E9B3-7DCD-9E48BBA1548B}.wem"
+     },
+     {
+      "Id": "140881386",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_en01_die_01.wav",
+      "CachePath": "86/{8616B597-96B8-58FD-37A8-C299258D42F0}.wem"
+     },
+     {
+      "Id": "499476120",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_en01_atk_02.wav",
+      "CachePath": "DF/{DF92FD09-A2BE-6B8C-AAA1-DBA9F5ABE314}.wem"
+     },
+     {
+      "Id": "594923400",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_en01_die_00.wav",
+      "CachePath": "8A/{8AC32B3A-DE67-B955-2325-BEC86E1DECC8}.wem"
+     },
+     {
+      "Id": "606881319",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_en01_atk_00.wav",
+      "CachePath": "86/{86FFCF23-2C3B-4224-F782-11B0CABE56CE}.wem"
+     },
+     {
+      "Id": "624596033",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_en01_hit_01.wav",
+      "CachePath": "EA/{EA17B7BB-09EB-9F65-AA48-1E58FD71C52C}.wem"
+     },
+     {
+      "Id": "704677976",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_en01_atk_01.wav",
+      "CachePath": "16/{1657C726-C289-0540-4521-ADA47738334F}.wem"
+     },
+     {
+      "Id": "884159187",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "btl_en01_atk_03.wav",
+      "CachePath": "1A/{1A3058E6-B635-7412-C710-BD45A6700969}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1527952784",
+      "Name": "EN01_Attack",
+      "ObjectPath": "\\Events\\SND\\BATTLE\\ENEMY\\EN01\\EN01_Attack",
+      "GUID": "{5F35196F-A97F-4DE8-B4CB-B4EFFC0AF4B6}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.1040816",
+      "DurationMax": "2.347211",
+      "MediaRefs": [
+       {
+        "Id": "499476120"
+       },
+       {
+        "Id": "606881319"
+       },
+       {
+        "Id": "704677976"
+       },
+       {
+        "Id": "884159187"
+       }
+      ]
+     },
+     {
+      "Id": "4191291246",
+      "Name": "EN01_Die",
+      "ObjectPath": "\\Events\\SND\\BATTLE\\ENEMY\\EN01\\EN01_Die",
+      "GUID": "{3B771089-1B4B-4B87-BED8-16762DE91173}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.7284807",
+      "DurationMax": "2.3640816",
+      "MediaRefs": [
+       {
+        "Id": "140881386"
+       },
+       {
+        "Id": "594923400"
+       }
+      ]
+     },
+     {
+      "Id": "32516291",
+      "Name": "EN01_Hit",
+      "ObjectPath": "\\Events\\SND\\BATTLE\\ENEMY\\EN01\\EN01_Hit",
+      "GUID": "{D01538B4-516A-4145-8873-9AAC567344E9}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.4078459",
+      "DurationMax": "1.9872109",
+      "MediaRefs": [
+       {
+        "Id": "16079584"
+       },
+       {
+        "Id": "624596033"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{7BA60500-8564-A870-485C-D0CB7FA64C2A}"
+ }
+}

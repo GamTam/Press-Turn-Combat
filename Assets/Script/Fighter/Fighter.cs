@@ -181,6 +181,8 @@ public class Fighter : MonoBehaviour
             
             foreach (Fighter fighter in target.CurrentTeam.PartyMembers)
             {
+                if (fighter._currentStatusEffect == StatusEffectType.DEAD) continue;
+                
                 AffinityTypes fighterAffinity =
                     fighter.AttemptDamage(skill.BaseDamage, skill.ElementType, skill.Healing);
 
