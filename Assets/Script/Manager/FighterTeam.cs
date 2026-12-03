@@ -42,15 +42,6 @@ public class FighterTeam : MonoBehaviour
 
     private IEnumerator EndFighterActionCoroutine(AffinityTypes currentAffinity)
     {
-        float time = 0f;
-        float duration = 3f;
-
-        while (time < duration)
-        {
-            time += Time.deltaTime;
-            yield return null;
-        }
-        
         int pressTurnsUsed = 1;
         bool useHalfTurns = false;
 

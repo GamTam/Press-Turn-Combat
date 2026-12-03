@@ -15,15 +15,13 @@ public class AIControlledFighter : Fighter
         UIManager.Instance.UpdateText(_stats.Name + "'s action!");
         
         float time = 0f;
-        float duration = 1.5f;
+        float duration = 0.5f;
         
         while (time < duration)
         {
             time += Time.deltaTime;
             yield return null;
         }
-        
-        AffinityTypes enemyAffinityToSkill = AffinityTypes.NONE;
         
         FighterTeam targetTeam = BattleManager.Instance.Teams[(BattleManager.Instance.CurrentTeam + 1) % 2];
         
@@ -37,7 +35,7 @@ public class AIControlledFighter : Fighter
         bool useSkill = Random.Range(0, 100) > 30;
 
         if (!useSkill)
-            enemyAffinityToSkill = BasicAttack(target);
+            yield return StartCoroutine(BasicAttack(target));
         else
         {
             Skill skillToUse = Skills[Random.Range(0, Skills.Length)];
@@ -52,9 +50,9 @@ public class AIControlledFighter : Fighter
                 }
             }
             
-            enemyAffinityToSkill = UseSkill(skillToUse, target);
+            yield return StartCoroutine(UseSkill(skillToUse, target));
         }
 
-        _currentTeam.EndFighterAction(enemyAffinityToSkill);
+        _currentTeam.EndFighterAction(_targetAffinity);
     }
 }

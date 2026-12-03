@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{76202CAE-C7AE-4D9B-AA24-3A7BC5A99F81}",
     "Language": "English(US)",
-    "Hash": "{338E670A-65A6-A298-F39B-D27BA425C43C}",
+    "Hash": "{8EF03D81-C2B5-A709-3AF9-A1DD2FF92E03}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\VOC\\BATTLE\\PLAYER\\BP01",
     "ShortName": "BP01",
     "Path": "English(US)/BP01.bnk",
@@ -702,6 +702,6 @@
     ]
    }
   ],
-  "FileHash": "{F2B4B4F1-D6AD-5214-8C15-A8A902B8EE26}"
+  "FileHash": "{4E44C104-6816-78F5-C0C3-BCEA6054851A}"
  }
 }

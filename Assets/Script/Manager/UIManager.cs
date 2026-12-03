@@ -153,7 +153,6 @@ public class UIManager : Singleton<UIManager>
     
     private void BackButtonPressed(InputAction.CallbackContext ctx)
     {
-        Debug.Log("aaaaaaaaaaaaaaaa");
         if (_backButton.gameObject.activeSelf) BackButtonPressed();
     }
 

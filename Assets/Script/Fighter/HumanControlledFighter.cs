@@ -17,27 +17,32 @@ public class HumanControlledFighter : Fighter
 
     private void UseSkill(Fighter target, FightActions actions, Skill skill)
     {
-        AffinityTypes enemyAffinityToSkill = AffinityTypes.NONE;
+        StartCoroutine(UseSkillCoroutine(target, actions, skill));
+    }
 
-        switch (actions)
+    private IEnumerator UseSkillCoroutine(Fighter target, FightActions actions, Skill skill)
+    {
+       switch (actions)
         {
             case FightActions.Fight:
-                enemyAffinityToSkill = BasicAttack(target);
+                yield return StartCoroutine(BasicAttack(target));
                 break;
             case FightActions.Skill:
-                enemyAffinityToSkill = UseSkill(skill, target);
+                yield return StartCoroutine(UseSkill(skill, target));
                 break;
             case FightActions.Guard:
-                enemyAffinityToSkill = Guard();
+                Guard();
+                yield return new WaitForSeconds(0.5f);
                 break;
             case FightActions.Pass:
-                enemyAffinityToSkill = PassTurn();
+                PassTurn();
+                yield return new WaitForSeconds(0.5f);
                 break;
         }
 
         UIManager.Instance.ToggleActionButtonVisibility(false);
         UIManager.Instance.OnPlayerFighterAction -= UseSkill;
 
-        _currentTeam.EndFighterAction(enemyAffinityToSkill);
+        _currentTeam.EndFighterAction(_targetAffinity);
     }
 }

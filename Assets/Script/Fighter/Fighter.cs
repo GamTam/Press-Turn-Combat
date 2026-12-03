@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class Fighter : MonoBehaviour
@@ -8,6 +9,7 @@ public class Fighter : MonoBehaviour
     [Space]
     [SerializeField] protected int _HP;
     [SerializeField] protected int _MP;
+    [SerializeField] protected float _timeBetweenMultihitAttacks = 0.1f;
 
     protected Buffs _currentBuffs;
     protected Buffs _tempBuffs;
@@ -34,6 +36,7 @@ public class Fighter : MonoBehaviour
     protected bool _turnComplete;
     protected FighterTeam _currentTeam;
     protected bool _guarding;
+    protected AffinityTypes _targetAffinity;
 
     public string Name => _stats.Name;
     public string HP => _HP + "/" + _stats.MaxHP;
@@ -53,10 +56,14 @@ public class Fighter : MonoBehaviour
         _MP = _stats.MaxMP;
 
         if (_animator == null) _animator = GetComponent<Animator>();
+        
+        _animator.Play("Idle", 0, Random.Range(0f, 1f));
     }
 
     private AffinityTypes AttemptDamage(int attackPower, DamageTypes element, bool healing=false)
     {
+        _animator.SetFloat("Random", Random.Range(0f, 1f));
+        
         AffinityTypes affinityToAttack = AffinityTypes.NONE;
 
         try { affinityToAttack = _stats.BaseAffinities[element]; }
@@ -123,51 +130,64 @@ public class Fighter : MonoBehaviour
         return false;
     }
 
-    protected AffinityTypes BasicAttack(Fighter target)
+    protected IEnumerator BasicAttack(Fighter target)
     {
-        AffinityTypes targetAffinity = target.AttemptDamage((int)Random.Range(_stats.STR * 0.75f, _stats.STR * 1.25f),
+        _targetAffinity = target.AttemptDamage((int)Random.Range(_stats.STR * 0.75f, _stats.STR * 1.25f),
             _stats.BaseAttackType);
 
         string str = _stats.Name + " attacked " + target.Name + "!\n";
         
-        if (targetAffinity == AffinityTypes.WEAK)
+        if (_targetAffinity == AffinityTypes.WEAK)
             str += target.Name + " was weak to " + _stats.Name + "'s attack!\n";
-        else if (targetAffinity == AffinityTypes.RESIST)
+        else if (_targetAffinity == AffinityTypes.RESIST)
             str += target.Name + " resisted " + _stats.Name + "'s attack!\n";
-        else if (targetAffinity == AffinityTypes.NULL)
+        else if (_targetAffinity == AffinityTypes.NULL)
             str += target.Name + " blocked " + _stats.Name + "'s attack!\n";
-        else if (targetAffinity == AffinityTypes.ABSORB)
+        else if (_targetAffinity == AffinityTypes.ABSORB)
             str += target.Name + " absorbed " + _stats.Name + "'s attack!\n";
 
         if (target.CurrentStatusEffect == StatusEffectType.DEAD) str += "<color=red>" + target.Name + " has collapsed!";
         // else str += target.Name + "'s HP is now " + target.HP + "!";
         UIManager.Instance.UpdateText(str);
+        _animator.Play("Attack");
+        _animator.Update(0);
         
-        if (targetAffinity == AffinityTypes.WEAK)
+        float time = 0;
+        float duration = _animator.GetCurrentAnimatorClipInfo(0).Length + 0.25f;
+        
+        if (_targetAffinity == AffinityTypes.WEAK)
             _bigAttackVoiceline.Post(gameObject); 
         else 
             _attackVoiceline.Post(gameObject);
 
-        return targetAffinity;
+        while (time < duration)
+        {
+            time += Time.deltaTime;
+            yield return null;
+        }
     }
 
-    protected AffinityTypes UseSkill(Skill skill, Fighter target = null)
+    protected IEnumerator UseSkill(Skill skill, Fighter target = null)
     {
-        AffinityTypes targetAffinity = AffinityTypes.NONE;
+        _targetAffinity = AffinityTypes.NONE;
         
         if (!CheckIfCanUseSkill(skill))
         {
             UIManager.Instance.UpdateText(_stats.Name + " tried to cast " + skill.Name + "... but couldn't afford it!\n");
-            return targetAffinity;
+            yield break;
         }
         
         if (skill.CostsHP) _HP -= skill.CostAmount;
         else _MP -= skill.CostAmount;
 
-        if (target == null) return targetAffinity;
+        if (target == null) yield break;
 
         _animator.Play("Skill");
-        if (targetAffinity == AffinityTypes.WEAK)
+
+        float time = 0;
+        float duration = _animator.GetCurrentAnimatorClipInfo(0).Length + 0.25f;
+        
+        if (_targetAffinity == AffinityTypes.WEAK)
             _bigAttackVoiceline.Post(gameObject); 
         else 
             _skillVoiceline.Post(gameObject);
@@ -194,12 +214,15 @@ public class Fighter : MonoBehaviour
                     currentWeakestAffinity = fighterAffinity;
                 else
                     currentWeakestAffinity = fighterAffinity;
+
+                duration -= Time.deltaTime;
+                yield return new WaitForSeconds(_timeBetweenMultihitAttacks);
             }
             
         }
         else
         {
-            targetAffinity = target.AttemptDamage(skill.BaseDamage, skill.ElementType, skill.Healing);
+            _targetAffinity = target.AttemptDamage(skill.BaseDamage, skill.ElementType, skill.Healing);
 
             str = _stats.Name + " cast " + skill.Name + " on " + target.Name + "!\n";
 
@@ -209,13 +232,13 @@ public class Fighter : MonoBehaviour
             }
             else
             {
-                if (targetAffinity == AffinityTypes.WEAK)
+                if (_targetAffinity == AffinityTypes.WEAK)
                     str += target.Name + " was weak to " + _stats.Name + "'s attack!\n";
-                else if (targetAffinity == AffinityTypes.RESIST)
+                else if (_targetAffinity == AffinityTypes.RESIST)
                     str += target.Name + " resisted " + _stats.Name + "'s attack!\n";
-                else if (targetAffinity == AffinityTypes.NULL)
+                else if (_targetAffinity == AffinityTypes.NULL)
                     str += target.Name + " blocked " + _stats.Name + "'s attack!\n";
-                else if (targetAffinity == AffinityTypes.ABSORB)
+                else if (_targetAffinity == AffinityTypes.ABSORB)
                     str += target.Name + " absorbed " + _stats.Name + "'s attack!\n";
             }
             
@@ -224,25 +247,29 @@ public class Fighter : MonoBehaviour
         
         UIManager.Instance.UpdateText(str);
 
-        return targetAffinity;
+        while (time < duration)
+        {
+            time += Time.deltaTime;
+            yield return null;
+        }
     }
 
-    protected AffinityTypes PassTurn()
+    protected void PassTurn()
     {
         UIManager.Instance.UpdateText(_stats.Name + " passed things to the next person!\n");
         _guardVoiceline.Post(gameObject);
-        return AffinityTypes.WEAK;
+        _targetAffinity = AffinityTypes.WEAK;
     }
     
     protected void UseItem() {}
 
-    protected AffinityTypes Guard()
+    protected void Guard()
     {
         _animator.Play("Guard");
         UIManager.Instance.UpdateText(_stats.Name + " put up their guard!\n");
         _guarding = true;
         _guardVoiceline.Post(gameObject);
-        return AffinityTypes.NONE;
+        _targetAffinity = AffinityTypes.NONE;
     }
 
     public virtual void TakeAction()

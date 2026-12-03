@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{D6C14216-8872-45E0-8085-940E97DBD150}",
     "Language": "SFX",
-    "Hash": "{DBEEC113-92CB-3A1F-7110-8A8356B3BC66}",
+    "Hash": "{425D6250-D12A-C931-9E38-EDEBF74D3C93}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\SFX\\BATTLE\\ENEMY\\EN01",
     "ShortName": "EN01",
     "Path": "EN01.bnk",
@@ -141,6 +141,6 @@
     ]
    }
   ],
-  "FileHash": "{7BA60500-8564-A870-485C-D0CB7FA64C2A}"
+  "FileHash": "{2122B0EC-D216-F3E5-6839-75C5C8CF283D}"
  }
 }
