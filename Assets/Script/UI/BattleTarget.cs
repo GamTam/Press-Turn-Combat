@@ -39,7 +39,7 @@ public class BattleTarget : MonoBehaviour
         float duration = _moveTime;
 
         Vector2 startPos = _rectTransform.anchoredPosition;
-        _reticle.transform.localScale = Vector3.one * 0.75f;
+        _reticle.transform.localScale = Vector3.one * 0.5f;
         _slider.gameObject.SetActive(false);
         
         while (time < duration)

@@ -1701,6 +1701,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1798988457}
     m_Modifications:
     - target: {fileID: 1722396487185529321, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
+      propertyPath: m_text
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 1722396487185529321, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
       propertyPath: m_fontColor.b
       value: 1
       objectReference: {fileID: 0}
@@ -1715,6 +1719,10 @@ PrefabInstance:
     - target: {fileID: 1722396487185529321, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4294967295
+      objectReference: {fileID: 0}
+    - target: {fileID: 1722396487185529321, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1905608168115041263, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
       propertyPath: m_Value
@@ -1835,6 +1843,14 @@ PrefabInstance:
     - target: {fileID: 7214165784087012069, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -32.336
+      objectReference: {fileID: 0}
+    - target: {fileID: 7997164116732812260, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
+      propertyPath: m_text
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 7997164116732812260, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8954239421644199933, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
       propertyPath: m_AnchorMax.x
@@ -3187,7 +3203,7 @@ Canvas:
   m_RenderMode: 1
   m_Camera: {fileID: 519420031}
   m_PlaneDistance: 0.4
-  m_PixelPerfect: 0
+  m_PixelPerfect: 1
   m_ReceivesEvents: 1
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
@@ -7939,6 +7955,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1798988457}
     m_Modifications:
+    - target: {fileID: 1722396487185529321, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 1905608168115041263, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
       propertyPath: m_TargetGraphic
       value: 
@@ -8042,6 +8062,10 @@ PrefabInstance:
     - target: {fileID: 7214165784087012069, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -32.336
+      objectReference: {fileID: 0}
+    - target: {fileID: 7997164116732812260, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8954239421644199933, guid: bbbb6b8a9c1ac8a4f9e4ebb7c819d06a, type: 3}
       propertyPath: m_AnchorMax.x
