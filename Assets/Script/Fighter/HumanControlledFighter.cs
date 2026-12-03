@@ -32,11 +32,11 @@ public class HumanControlledFighter : Fighter
                 break;
             case FightActions.Guard:
                 Guard();
-                yield return new WaitForSeconds(0.5f);
+                yield return new WaitForSeconds(0.75f);
                 break;
             case FightActions.Pass:
                 PassTurn();
-                yield return new WaitForSeconds(0.5f);
+                yield return new WaitForSeconds(0.75f);
                 break;
         }
 

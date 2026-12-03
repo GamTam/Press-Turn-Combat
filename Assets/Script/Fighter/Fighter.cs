@@ -55,6 +55,9 @@ public class Fighter : MonoBehaviour
         _HP = _stats.MaxHP;
         _MP = _stats.MaxMP;
 
+        SpriteRenderer sr = GetComponentInChildren<SpriteRenderer>();
+        sr.material = new Material(sr.material);
+
         if (_animator == null) _animator = GetComponent<Animator>();
         
         _animator.Play("Idle", 0, Random.Range(0f, 1f));
@@ -153,7 +156,7 @@ public class Fighter : MonoBehaviour
         _animator.Update(0);
         
         float time = 0;
-        float duration = _animator.GetCurrentAnimatorClipInfo(0).Length + 0.25f;
+        float duration = _animator.GetCurrentAnimatorClipInfo(0).Length + 0.4f;
         
         if (_targetAffinity == AffinityTypes.WEAK)
             _bigAttackVoiceline.Post(gameObject); 
@@ -185,7 +188,7 @@ public class Fighter : MonoBehaviour
         _animator.Play("Skill");
 
         float time = 0;
-        float duration = _animator.GetCurrentAnimatorClipInfo(0).Length + 0.25f;
+        float duration = _animator.GetCurrentAnimatorClipInfo(0).Length + 0.4f;
         
         if (_targetAffinity == AffinityTypes.WEAK)
             _bigAttackVoiceline.Post(gameObject); 
