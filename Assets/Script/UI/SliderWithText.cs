@@ -29,7 +29,7 @@ public class SliderWithText : MonoBehaviour
     private IEnumerator SetSliderPositionAnimated(int pos)
     {
         float time = 0f;
-        float duration = 0.25f;
+        float duration = _transitionTime;
 
         float startingPos = _slider.value;
         float endPos = pos;

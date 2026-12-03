@@ -18,6 +18,10 @@ public class Fighter : MonoBehaviour
     [SerializeField] protected Animator _animator;
     
     [Space]
+    [Header("UI")]
+    [SerializeField] private GameObject _reticleTarget;
+    
+    [Space]
     [Header("Voicelines")]
     [SerializeField] private AK.Wwise.Event _battleOpenVoiceline;
     [SerializeField] private AK.Wwise.Event _attackVoiceline;
@@ -39,11 +43,14 @@ public class Fighter : MonoBehaviour
     protected AffinityTypes _targetAffinity;
 
     public string Name => _stats.Name;
-    public string HP => _HP + "/" + _stats.MaxHP;
-    public string MP => _MP + "/" + _stats.MaxMP;
+    public int HP => _HP;
+    public int MaxHP => _stats.MaxHP;
+    public int MP => _MP;
     public Skill[] Skills => _stats.Skills.ToArray();
     public StatusEffectType CurrentStatusEffect => _currentStatusEffect;
     public FighterTeam CurrentTeam => _currentTeam;
+
+    public Vector3 ReticlePos => _reticleTarget.transform.position;
 
     public void SetFighterTeam(FighterTeam team)
     {

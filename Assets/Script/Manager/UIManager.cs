@@ -14,10 +14,9 @@ public class UIManager : Singleton<UIManager>
     [SerializeField] private TMP_Text _fighterNameText;
     [SerializeField] private GameObject _actionButtons;
     [SerializeField] private GameObject _backButton;
+    [SerializeField] private BattleTarget _targetReticle;
     [Space] [SerializeField] private GameObject _skillGrid;
     [SerializeField] private Button _skillButtonPrefab;
-    [Space] [SerializeField] private TMP_Text _playerPartyHealthPrefab;
-    [SerializeField] private TMP_Text _enemyPartyHealthPrefab;
     [Space] [SerializeField] private AK.Wwise.Event _confirmSound;
     [SerializeField] private AK.Wwise.Event _backSound;
 
@@ -27,14 +26,16 @@ public class UIManager : Singleton<UIManager>
     private List<Button> _skillButtonList = new List<Button>();
     private List<Skill> _skillList = new List<Skill>();
     private int _skillToUse = 0;
+    [SerializeField] private int _currentSelectedEnemy = 0;
+    private Canvas _canvas;
 
-    private bool _selectingTargets;
     private bool _selectingSkill;
     private FightActions _nextAction;
     public event Action<Fighter, FightActions, Skill> OnPlayerFighterAction;
 
     private void Awake()
     {
+        _canvas = GetComponent<Canvas>();
         InputManager.Controls.UI.Cancel.performed += BackButtonPressed;  
     }
     
@@ -58,25 +59,65 @@ public class UIManager : Singleton<UIManager>
     {
         if (on)
         {
-            Debug.Log("Shown action buttons");
             InputManager.SetControlMode(InputManager.ControlType.Battle);
             EventSystem.current.SetSelectedGameObject(null);
             InputManager.Controls.Battle.Attack.performed += FightButtonPressed;
             InputManager.Controls.Battle.Skill.performed += SkillButtonPressed;
             InputManager.Controls.Battle.Guard.performed += GuardButtonPressed;
             InputManager.Controls.Battle.Pass.performed += PassButtonPressed;
+            InputManager.Controls.Battle.SelectTarget.performed += OnSelectTarget;
+
+            while (BattleManager.Instance.Teams[1].PartyMembers[_currentSelectedEnemy].CurrentStatusEffect ==
+                   StatusEffectType.DEAD)
+            {
+                _currentSelectedEnemy -= 1;
+                if (_currentSelectedEnemy >= BattleManager.Instance.Teams[1].PartyMembers.Count) _currentSelectedEnemy = 0;
+                else if (_currentSelectedEnemy < 0) _currentSelectedEnemy = BattleManager.Instance.Teams[1].PartyMembers.Count - 1;
+            }
+            UpdateReticle(false);
         }
         else
         {
-            Debug.Log("Hid action buttons");
             InputManager.SetControlMode(InputManager.ControlType.UI);
             InputManager.Controls.Battle.Attack.performed -= FightButtonPressed;
             InputManager.Controls.Battle.Skill.performed -= SkillButtonPressed;
             InputManager.Controls.Battle.Guard.performed -= GuardButtonPressed;
             InputManager.Controls.Battle.Pass.performed -= PassButtonPressed; 
+            InputManager.Controls.Battle.SelectTarget.performed -= OnSelectTarget; 
         }
         
+        _targetReticle.gameObject.SetActive(on);
         _actionButtons.SetActive(on);
+    }
+    
+    private void OnSelectTarget(InputAction.CallbackContext ctx)
+    {
+        Vector2 selection = ctx.ReadValue<Vector2>();
+        
+        if (selection.x == 0) return;
+
+        do {
+            _currentSelectedEnemy += (int)selection.x;
+            if (_currentSelectedEnemy >= BattleManager.Instance.Teams[1].PartyMembers.Count) _currentSelectedEnemy = 0;
+            else if (_currentSelectedEnemy < 0)
+                _currentSelectedEnemy = BattleManager.Instance.Teams[1].PartyMembers.Count - 1;
+        } while (BattleManager.Instance.Teams[1].PartyMembers[_currentSelectedEnemy].CurrentStatusEffect == StatusEffectType.DEAD);
+
+        UpdateReticle(true);
+    }
+
+    private void UpdateReticle(bool playSound)
+    {
+        Vector2 enemyPos = Camera.main.WorldToScreenPoint(BattleManager.Instance.Teams[1]
+            .PartyMembers[_currentSelectedEnemy].ReticlePos);
+        float scaleFactor = _canvas.scaleFactor;
+
+        enemyPos = new Vector2(enemyPos.x / scaleFactor, enemyPos.y / scaleFactor);
+
+        int currentHP = BattleManager.Instance.Teams[1].PartyMembers[_currentSelectedEnemy].HP;
+        int maxHP = BattleManager.Instance.Teams[1].PartyMembers[_currentSelectedEnemy].MaxHP;
+        
+        _targetReticle.SetPosition(enemyPos, currentHP, maxHP, playSound);
     }
 
     private void FightButtonPressed(InputAction.CallbackContext ctx)
@@ -89,8 +130,9 @@ public class UIManager : Singleton<UIManager>
         _skillToUse = 0;
         _nextAction = FightActions.Fight;
         _confirmSound.Post(gameObject);
-        _backButton.gameObject.SetActive(true);
-        TargetSelectionInit();
+        ToggleActionButtonVisibility(false);
+        
+        OnPlayerFighterAction?.Invoke(BattleManager.Instance.Teams[1].PartyMembers[_currentSelectedEnemy], FightActions.Fight, new Skill());
     }
     
     private void SkillButtonPressed(InputAction.CallbackContext ctx)
@@ -100,6 +142,13 @@ public class UIManager : Singleton<UIManager>
 
     public void SkillButtonPressed()
     {
+        foreach (Button button in _skillButtonList)
+        {
+            Destroy(button.gameObject);
+        }
+
+        _skillButtonList = new List<Button>();
+        
         _skillToUse = 0;
         _selectingSkill = true;
         _nextAction = FightActions.Skill;
@@ -125,14 +174,14 @@ public class UIManager : Singleton<UIManager>
     {
         _confirmSound.Post(gameObject);
         _skillToUse = obj.GetSiblingIndex() - 1;
-        _backButton.gameObject.SetActive(true);
+        _backButton.gameObject.SetActive(false);
         
         foreach (Button button in _skillButtonList)
         {
             button.gameObject.SetActive(false);
         }
         
-        TargetSelectionInit();
+        OnPlayerFighterAction?.Invoke(BattleManager.Instance.Teams[1].PartyMembers[_currentSelectedEnemy], FightActions.Skill, _skillList[_skillToUse]);
     }
 
     private void GuardButtonPressed(InputAction.CallbackContext ctx)
@@ -142,6 +191,7 @@ public class UIManager : Singleton<UIManager>
     
     public void GuardButtonPressed()
     {
+        ToggleActionButtonVisibility(false);
         OnPlayerFighterAction?.Invoke(null, FightActions.Guard, new Skill());
         _confirmSound.Post(gameObject);
     }
@@ -153,6 +203,7 @@ public class UIManager : Singleton<UIManager>
 
     public void PassButtonPressed()
     {
+        ToggleActionButtonVisibility(false);
         OnPlayerFighterAction?.Invoke(null, FightActions.Pass, new Skill());
         _confirmSound.Post(gameObject);
     }
@@ -166,22 +217,7 @@ public class UIManager : Singleton<UIManager>
     {
         _backSound.Post(gameObject);
 
-        if (_nextAction == FightActions.Fight && _selectingTargets) {
-            TargetSelectionStop();
-            ToggleActionButtonVisibility(true);
-            _backButton.gameObject.SetActive(false);
-        } 
-        else if (_nextAction == FightActions.Skill && _selectingTargets)
-        {
-            TargetSelectionStop();
-        
-            foreach (Button button in _skillButtonList)
-            {
-                button.gameObject.SetActive(true);
-            }
-            EventSystem.current.SetSelectedGameObject(_skillButtonList[0].GetComponentInChildren<Button>().gameObject);
-        }
-        else if (_nextAction == FightActions.Skill && _selectingSkill)
+        if (_nextAction == FightActions.Skill && _selectingSkill)
         {
             _backButton.gameObject.SetActive(false);
             _selectingSkill = false;
@@ -193,65 +229,6 @@ public class UIManager : Singleton<UIManager>
             _skillButtonList = new List<Button>();
             ToggleActionButtonVisibility(true);
         }
-    }
-
-    private void TargetSelectionInit()
-    {
-        _selectingTargets = true;
-        ToggleActionButtonVisibility(false);
-        _backButton.gameObject.SetActive(true);
-        StartCoroutine(EnableTargetSelectionButtons());
-    }
-
-    private IEnumerator EnableTargetSelectionButtons()
-    {
-        yield return null;
-        
-        foreach (TMP_Text text in _enemyPartyHealth)
-        {
-            text.transform.GetComponentInChildren<Button>().interactable = true;
-        }
-
-        foreach (TMP_Text text in _enemyPartyHealth)
-        {
-            if (text.gameObject.activeSelf)
-            {
-                EventSystem.current.SetSelectedGameObject(text.GetComponentInChildren<Button>().gameObject);
-                yield break;
-            }
-        }
-    }
-
-    private void TargetSelectionStop()
-    {
-        _selectingTargets = false;
-        foreach (TMP_Text text in _enemyPartyHealth)
-        {
-            text.transform.GetComponentInChildren<Button>().interactable = false;
-        }
-    }
-
-    public void TargetSelectionEnd(Transform obj)
-    {
-        _selectingTargets = false;
-        _selectingSkill = false;
-        
-        _backButton.gameObject.SetActive(false);
-        
-        foreach (Button button in _skillButtonList)
-        {
-            Destroy(button.gameObject);
-        }
-
-        _skillButtonList = new List<Button>();
-        
-        foreach (TMP_Text text in _enemyPartyHealth)
-        {
-            text.transform.GetComponentInChildren<Button>().interactable = false;
-        }
-        
-        OnPlayerFighterAction?.Invoke(BattleManager.Instance.Teams[1].PartyMembers[obj.GetSiblingIndex() - 1], _nextAction, _skillList[_skillToUse]);
-        _confirmSound.Post(gameObject);
     }
     
     public void ShowBattleState()
@@ -267,48 +244,6 @@ public class UIManager : Singleton<UIManager>
             else str += "O";
         }
 
-        _turnText.text = str;
-
-        if (_playerPartyHealth.Count == 0)
-        {
-            foreach (Fighter fighter in BattleManager.Instance.Teams[0].PartyMembers)
-            {
-                TMP_Text instance =
-                    Instantiate(_playerPartyHealthPrefab, _playerPartyHealthPrefab.transform.parent);
-                instance.text = fighter.Name + "\n" + fighter.HP;
-                instance.gameObject.SetActive(true);
-                _playerPartyHealth.Add(instance);
-            }
-        }
-        else
-        {
-            for (int i = 0; i < BattleManager.Instance.Teams[0].PartyMembers.Count; i++)
-            {
-                _playerPartyHealth[i].text = BattleManager.Instance.Teams[0].PartyMembers[i].Name + "\n" + BattleManager.Instance.Teams[0].PartyMembers[i].HP;
-            }
-        }
-        
-        if (_enemyPartyHealth.Count == 0)
-        {
-            foreach (Fighter fighter in BattleManager.Instance.Teams[1].PartyMembers)
-            {
-                TMP_Text instance =
-                    Instantiate(_enemyPartyHealthPrefab, _enemyPartyHealthPrefab.transform.parent);
-                instance.text = fighter.Name + "\n" + fighter.HP;
-                instance.gameObject.SetActive(true);
-                _enemyPartyHealth.Add(instance);
-            }
-        }
-        else
-        {
-            for (int i = 0; i < BattleManager.Instance.Teams[1].PartyMembers.Count; i++)
-            {
-                if (BattleManager.Instance.Teams[1].PartyMembers[i].CurrentStatusEffect == StatusEffectType.DEAD) _enemyPartyHealth[i].gameObject.SetActive(false);
-                else _enemyPartyHealth[i].gameObject.SetActive(true);
-                
-                _enemyPartyHealth[i].text = BattleManager.Instance.Teams[1].PartyMembers[i].Name + "\n" + BattleManager.Instance.Teams[1].PartyMembers[i].HP;
-            }
-        }
-        
+        _turnText.text = str;   
     }
 }
