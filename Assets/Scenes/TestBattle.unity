@@ -1408,7 +1408,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 292162908}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 15b70311d741d21439887f7206b5db13, type: 3}
   m_Name: 
@@ -1421,7 +1421,7 @@ MonoBehaviour:
   data:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: 8349db4a1546b58439d71c1ea3cf10d6, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: a7c9da1881b133341b15da86c05be276, type: 2}
   useCallbacks: 0
   stopSoundOnDisable: 1
   Callbacks: []
@@ -7429,22 +7429,6 @@ MonoBehaviour:
       UseMagForDamageCalc: 1
       ElementType: 16
       Multihit: 0
-      Healing: 0
-      BuffType: 0
-      BuffStats: 0
-      HowManyBuffTiers: 0
-      StatusEffect: 0
-      StatusEffectChance: 0
-      PhysCharge: 0
-      MagCharge: 0
-      PressTurnsToAdd: 
-    - Name: Maragilao
-      CostAmount: 18
-      CostsHP: 0
-      BaseDamage: 50
-      UseMagForDamageCalc: 1
-      ElementType: 16
-      Multihit: 1
       Healing: 0
       BuffType: 0
       BuffStats: 0
