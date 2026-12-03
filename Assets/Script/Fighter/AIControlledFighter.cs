@@ -12,7 +12,7 @@ public class AIControlledFighter : Fighter
 
     private IEnumerator WaitForPlayerInput()
     {
-        UIManager.Instance.UpdateText(_stats.Name + "'s action!");
+        UIManager.Instance.UpdateText("");
         
         float time = 0f;
         float duration = 0.5f;

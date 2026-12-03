@@ -11,6 +11,7 @@ public class UIManager : Singleton<UIManager>
 {
     [SerializeField] private TMP_Text _updateTextPrefab;
     [SerializeField] private TMP_Text _turnText;
+    [SerializeField] private TMP_Text _fighterNameText;
     [SerializeField] private GameObject _actionButtons;
     [SerializeField] private GameObject _backButton;
     [Space] [SerializeField] private GameObject _skillGrid;
@@ -41,6 +42,11 @@ public class UIManager : Singleton<UIManager>
     {
         _updateTextPrefab.text = str;
         _updateTextPrefab.gameObject.SetActive(true);
+    }
+
+    public void UpdateFighterName(string str)
+    {
+        _fighterNameText.text = str;
     }
 
     public void UpdateSkillList(List<Skill> skillList)

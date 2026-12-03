@@ -15,7 +15,7 @@ public class Fighter : MonoBehaviour
     protected Buffs _tempBuffs;
     
     [SerializeField] protected StatusEffectType _currentStatusEffect;
-    [SerializeField] private Animator _animator;
+    [SerializeField] protected Animator _animator;
     
     [Space]
     [Header("Voicelines")]
@@ -149,8 +149,6 @@ public class Fighter : MonoBehaviour
         else if (_targetAffinity == AffinityTypes.ABSORB)
             str += target.Name + " absorbed " + _stats.Name + "'s attack!\n";
 
-        if (target.CurrentStatusEffect == StatusEffectType.DEAD) str += "<color=red>" + target.Name + " has collapsed!";
-        // else str += target.Name + "'s HP is now " + target.HP + "!";
         UIManager.Instance.UpdateText(str);
         _animator.Play("Attack");
         _animator.Update(0);
@@ -244,8 +242,6 @@ public class Fighter : MonoBehaviour
                 else if (_targetAffinity == AffinityTypes.ABSORB)
                     str += target.Name + " absorbed " + _stats.Name + "'s attack!\n";
             }
-            
-            if (target.CurrentStatusEffect == StatusEffectType.DEAD) str += "<color=red>" + target.Name + " has collapsed!";
         }
         
         UIManager.Instance.UpdateText(str);
@@ -259,7 +255,7 @@ public class Fighter : MonoBehaviour
 
     protected void PassTurn()
     {
-        UIManager.Instance.UpdateText(_stats.Name + " passed things to the next person!\n");
+        UIManager.Instance.UpdateText("");
         _guardVoiceline.Post(gameObject);
         _targetAffinity = AffinityTypes.WEAK;
     }
@@ -269,7 +265,7 @@ public class Fighter : MonoBehaviour
     protected void Guard()
     {
         _animator.Play("Guard");
-        UIManager.Instance.UpdateText(_stats.Name + " put up their guard!\n");
+        UIManager.Instance.UpdateText("");
         _guarding = true;
         _guardVoiceline.Post(gameObject);
         _targetAffinity = AffinityTypes.NONE;

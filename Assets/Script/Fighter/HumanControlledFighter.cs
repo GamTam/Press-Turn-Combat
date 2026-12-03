@@ -9,7 +9,9 @@ public class HumanControlledFighter : Fighter
     {
         base.TakeAction();
         _guarding = false;
-        UIManager.Instance.UpdateText(_stats.Name + "'s action!");
+        _animator.SetBool("Selected", true);
+        UIManager.Instance.UpdateText("");
+        UIManager.Instance.UpdateFighterName(_stats.Name);
         UIManager.Instance.ToggleActionButtonVisibility(true);
         UIManager.Instance.UpdateSkillList(Skills.ToList());
         UIManager.Instance.OnPlayerFighterAction += UseSkill;
@@ -17,6 +19,7 @@ public class HumanControlledFighter : Fighter
 
     private void UseSkill(Fighter target, FightActions actions, Skill skill)
     {
+        _animator.SetBool("Selected", false);
         StartCoroutine(UseSkillCoroutine(target, actions, skill));
     }
 
