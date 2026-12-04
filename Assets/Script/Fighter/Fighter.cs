@@ -148,16 +148,16 @@ public class Fighter : MonoBehaviour
         _targetAffinity = target.AttemptDamage((int)Random.Range(_stats.STR * 0.75f, _stats.STR * 1.25f),
             _stats.BaseAttackType);
 
-        string str = _stats.Name + " attacked " + target.Name + "!\n";
+        string str = "Basic attack\n";
         
         if (_targetAffinity == AffinityTypes.WEAK)
-            str += target.Name + " was weak to " + _stats.Name + "'s attack!\n";
+            str += "<color=red>Weakness!\n";
         else if (_targetAffinity == AffinityTypes.RESIST)
-            str += target.Name + " resisted " + _stats.Name + "'s attack!\n";
+            str += "<color=red>Resistance!\n";
         else if (_targetAffinity == AffinityTypes.NULL)
-            str += target.Name + " blocked " + _stats.Name + "'s attack!\n";
+            str += "<color=red>Blocked!\n";
         else if (_targetAffinity == AffinityTypes.ABSORB)
-            str += target.Name + " absorbed " + _stats.Name + "'s attack!\n";
+            str += "<color=red>Absorbed!\n";
 
         UIManager.Instance.UpdateText(str);
         _animator.Play("Attack");
@@ -209,7 +209,9 @@ public class Fighter : MonoBehaviour
         
         if (skill.Multihit)
         {
-            str = _stats.Name + " cast " + skill.Name + "!\n";
+            str = skill.Name + "\n";
+            UIManager.Instance.UpdateText(str);
+            
             AffinityTypes currentWeakestAffinity = AffinityTypes.NONE;
             
             foreach (Fighter fighter in target.CurrentTeam.PartyMembers)
@@ -232,31 +234,40 @@ public class Fighter : MonoBehaviour
                 yield return new WaitForSeconds(_timeBetweenMultihitAttacks);
             }
             
+            if (!skill.Healing)
+            {
+                if (_targetAffinity == AffinityTypes.WEAK)
+                    str += "<color=red>Weakness!\n";
+                else if (_targetAffinity == AffinityTypes.RESIST)
+                    str += "<color=red>Resistance!\n";
+                else if (_targetAffinity == AffinityTypes.NULL)
+                    str += "<color=red>Blocked!\n";
+                else if (_targetAffinity == AffinityTypes.ABSORB)
+                    str += "<color=red>Absorbed!\n";
+            }
+            
+            UIManager.Instance.UpdateText(str);
         }
         else
         {
             _targetAffinity = target.AttemptDamage(skill.BaseDamage, skill.ElementType, skill.Healing);
 
-            str = _stats.Name + " cast " + skill.Name + " on " + target.Name + "!\n";
+            str = skill.Name + "\n";
 
-            if (skill.Healing)
-            {
-                str = _stats.Name + " healed " + target.Name + "!\n";
-            }
-            else
+            if (!skill.Healing)
             {
                 if (_targetAffinity == AffinityTypes.WEAK)
-                    str += target.Name + " was weak to " + _stats.Name + "'s attack!\n";
+                    str += "<color=red>Weakness!\n";
                 else if (_targetAffinity == AffinityTypes.RESIST)
-                    str += target.Name + " resisted " + _stats.Name + "'s attack!\n";
+                    str += "<color=red>Resistance!\n";
                 else if (_targetAffinity == AffinityTypes.NULL)
-                    str += target.Name + " blocked " + _stats.Name + "'s attack!\n";
+                    str += "<color=red>Blocked!\n";
                 else if (_targetAffinity == AffinityTypes.ABSORB)
-                    str += target.Name + " absorbed " + _stats.Name + "'s attack!\n";
+                    str += "<color=red>Absorbed!\n";
             }
+            
+            UIManager.Instance.UpdateText(str);
         }
-        
-        UIManager.Instance.UpdateText(str);
 
         while (time < duration)
         {
