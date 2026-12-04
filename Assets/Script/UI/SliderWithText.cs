@@ -28,7 +28,7 @@ public class SliderWithText : MonoBehaviour
         if (!_inTransition)
             StartCoroutine(SetSliderPositionAnimated(pos));
     }
-
+    
     private IEnumerator SetSliderPositionAnimated(int pos)
     {
         _inTransition = true;
